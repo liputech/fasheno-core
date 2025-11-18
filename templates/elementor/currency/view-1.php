@@ -9,8 +9,8 @@
 use RadiusTheme\SB\Helpers\Fns;
 ?>
 
-<?php if( Fns::is_module_active( 'currency_switcher' ) ) { ?>
-<div class="rt-currency">
-    <?php echo do_shortcode('[currency_switcher]')  ?>
-</div>
+<?php if( function_exists( 'rtsbpro' ) && Fns::is_module_active( 'currency_switcher' ) ) { ?>
+    <div class="rt-currency">
+        <?php echo do_shortcode('[currency_switcher]')  ?>
+    </div>
 <?php } ?>

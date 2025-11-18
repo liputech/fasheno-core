@@ -66,7 +66,8 @@ class ShopBuilderHooks {
 					'url'   => fasheno_get_img('grid-style-01.png'),
 				],
 			],
-			$fields['layout']['options']
+			// Ensure second argument is an array to avoid PHP warnings when it's null
+			(array) ( $fields['layout']['options'] ?? [] )
 		);
 
 		$insert_array1 = [
@@ -149,7 +150,7 @@ class ShopBuilderHooks {
 					'url'   => fasheno_get_img('grid-style-01.png'),
 				],
 			],
-			$fields['layout']['options']
+			(array) ( $fields['layout']['options'] ?? [] )
 		);
 
 		$fields['cat_alignment']['condition'] = [
@@ -192,14 +193,15 @@ class ShopBuilderHooks {
 					'url' => fasheno_get_img('grid-style-01.png'),
 				],
 			],
-			$fields['layout']['options']
+			(array) ( $fields['layout']['options'] ?? [] )
 		);
 
-		$action_btn_presets = $fields['action_btn_preset']['condition']['layout!'];
-		$fields['action_btn_preset']['condition']['layout!'] = array_merge( $action_btn_presets,  ['fasheno-grid-layout1'] );
+		// Make sure these condition arrays are arrays before merging
+		$action_btn_presets = (array) ( $fields['action_btn_preset']['condition']['layout!'] ?? [] );
+		$fields['action_btn_preset']['condition']['layout!'] = array_merge( (array) $action_btn_presets,  ['fasheno-grid-layout1'] );
 
-		$action_btn_positions = $fields['action_btn_position']['condition']['layout!'];
-		$fields['action_btn_position']['condition']['layout!'] = array_merge( $action_btn_positions,  ['fasheno-grid-layout1'] );
+		$action_btn_positions = (array) ( $fields['action_btn_position']['condition']['layout!'] ?? [] );
+		$fields['action_btn_position']['condition']['layout!'] = array_merge( (array) $action_btn_positions,  ['fasheno-grid-layout1'] );
 
 		$insert_array = [
 			'fasheno_countdown_wrap_heading' => [
@@ -304,7 +306,7 @@ class ShopBuilderHooks {
 					'url' => fasheno_get_img('list-style-01.png'),
 				],
 			],
-			$fields['layout']['options']
+			(array) ( $fields['layout']['options'] ?? [] )
 		);
 
 		unset(
@@ -323,14 +325,14 @@ class ShopBuilderHooks {
 					'url' => fasheno_get_img('list-style-01.png'),
 				],
 			],
-			$fields['layout']['options']
+			(array) ( $fields['layout']['options'] ?? [] )
 		);
 
-		$action_btn_presets = $fields['action_btn_preset']['condition']['layout!'];
-		$fields['action_btn_preset']['condition']['layout!'] = array_merge( $action_btn_presets,  ['fasheno-slider-layout1'] );
+		$action_btn_presets = (array) ( $fields['action_btn_preset']['condition']['layout!'] ?? [] );
+		$fields['action_btn_preset']['condition']['layout!'] = array_merge( (array) $action_btn_presets,  ['fasheno-slider-layout1'] );
 
-		$action_btn_positions = $fields['action_btn_position']['condition']['layout!'];
-		$fields['action_btn_position']['condition']['layout!'] = array_merge( $action_btn_positions,  ['fasheno-slider-layout1'] );
+		$action_btn_positions = (array) ( $fields['action_btn_position']['condition']['layout!'] ?? [] );
+		$fields['action_btn_position']['condition']['layout!'] = array_merge( (array) $action_btn_positions,  ['fasheno-slider-layout1'] );
 
 		return $fields;
 	}
