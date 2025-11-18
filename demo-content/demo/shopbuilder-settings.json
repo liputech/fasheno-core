@@ -180,6 +180,12 @@
                     "show",
                     "required"
                 ]
+            },
+            "optimization": {
+                "optimization_intro": "",
+                "enable_optimization": "on",
+                "load_elementor_scripts": "on",
+                "context_asset_loading": "on"
             }
         },
         "elements": {
@@ -692,14 +698,15 @@
                 "product_hook_priority": "",
                 "size_chart_button_action": "popups",
                 "chart_field_intro": "",
-                "chart_field": "[{\"title\":\"Size Guide\",\"apply_for\":\"product\",\"applicable_products\":[{\"value\":3992,\"label\":\"CAU Athleta Westlake Cardigan Sweater, Dragonfruit Pink ( ID 3992)\"},{\"value\":5980,\"label\":\"Full Wide-striped Sweater ( ID 5980)\"},{\"value\":5997,\"label\":\"Casual Laptop Backpack ( ID 5997)\"},{\"value\":6039,\"label\":\"EUC Athleta Westlake Cardigan Sweater, Dragonfruit Pink ( ID 6039)\"},{\"value\":3116,\"label\":\"Cream Leather Sneakers ( ID 3116)\"},{\"value\":6187,\"label\":\"Leather Women's Tote Bag ( ID 6187)\"}],\"size_chart_image\":{\"id\":7292,\"source\":\"https:\\\/\\\/www.radiustheme.com\\\/demo\\\/wordpress\\\/themes\\\/fasheno\\\/wp-content\\\/uploads\\\/2025\\\/01\\\/sb-product-size-chart.webp\"},\"uniqueid\":\"rtsb_repeater_item_0\"}]",
+                "chart_field": "[{\"title\":\"Size Guide\",\"apply_for\":\"product\",\"applicable_products\":[{\"value\":3992,\"label\":\"CAU Athleta Westlake Cardigan Sweater, Dragonfruit Pink ( ID 3992)\"},{\"value\":5997,\"label\":\"Travel Laptop Backpack ( ID 5997)\"},{\"value\":6039,\"label\":\"EUC Athleta Westlake Cardigan Sweater, Dragonfruit Pink ( ID 6039)\"},{\"value\":3116,\"label\":\"Cream Leather Sneakers ( ID 3116)\"},{\"value\":8233,\"label\":\"Full Wide-striped Sweater ( ID 8233)\"},{\"value\":6187,\"label\":\"Leather Women's Tote Bag ( ID 6187)\"}],\"size_chart_image\":{\"id\":7292,\"source\":\"https:\\\/\\\/www.radiustheme.com\\\/demo\\\/wordpress\\\/themes\\\/fasheno\\\/wp-content\\\/uploads\\\/2025\\\/01\\\/sb-product-size-chart.webp\"},\"uniqueid\":\"rtsb_repeater_item_0\"}]",
                 "size_chart_button_height": "",
                 "size_chart_wrapper_padding": "",
                 "size_chart_wrapper_margin": "",
                 "size_chart_button_background_color": "",
                 "size_chart_button_text_color": "",
                 "size_chart_button_background_hover_color": "",
-                "size_chart_button_text_hover_color": ""
+                "size_chart_button_text_hover_color": "",
+                "size_chart_button_text": "Size Chart"
             },
             "product_badges": {
                 "active": "on",
@@ -721,7 +728,7 @@
                 "product_page_group_hook_priority": "",
                 "product_page_group_badge_position": "top-left",
                 "badges_field_intro": "",
-                "badges_field": "[{\"title\":\"Hot\",\"badge_condition\":\"custom\",\"badge_for\":\"on_sale\",\"badges_type\":\"text\",\"badge_preset\":\"preset2\",\"badges_text\":\"Hot\",\"apply_for\":\"product\",\"applicable_products\":[{\"value\":3108,\"label\":\"Striped cotton linen shirt ( ID 3108)\"},{\"value\":3111,\"label\":\"Medium-comfort jeans ( ID 3111)\"},{\"value\":3118,\"label\":\"Wool slim houndstooth jacket ( ID 3118)\"},{\"value\":3101,\"label\":\"Buttoned texture T-shirt ( ID 3101)\"},{\"value\":3097,\"label\":\"Quilted fur-effect bag ( ID 3097)\"}],\"badge_text_color\":\"#ffffff\",\"badge_bg_color\":\"#ffab02\",\"badge_font_width\":\"400\",\"uniqueid\":\"rtsb_repeater_item_0\"},{\"title\":\"Sale\",\"badge_condition\":\"custom\",\"badge_for\":\"on_sale\",\"badges_type\":\"text\",\"badge_preset\":\"preset2\",\"badges_text\":\"Sale\",\"apply_for\":\"product\",\"applicable_products\":[{\"value\":3109,\"label\":\"Slim fit structured suit shirt ( ID 3109)\"},{\"value\":3117,\"label\":\"Ninexis Full Size V-Neck ( ID 3117)\"},{\"value\":3101,\"label\":\"Buttoned texture T-shirt ( ID 3101)\"}],\"badge_text_color\":\"#ffffff\",\"badge_bg_color\":\"#54a652\",\"badge_font_width\":\"400\",\"uniqueid\":\"rtsb_repeater_item_1\"},{\"title\":\"Discount\",\"badge_condition\":\"dynamic\",\"badge_for\":\"on_sale\",\"badges_type\":\"text\",\"badge_preset\":\"preset2\",\"badges_text\":\"New\",\"show_badges_percent_text\":\"on\",\"apply_for\":\"product\",\"applicable_products\":[{\"value\":658,\"label\":\"Textured cotton T-shirt ( ID 658)\"},{\"value\":3097,\"label\":\"Quilted fur-effect bag ( ID 3097)\"},{\"value\":3108,\"label\":\"Striped cotton linen shirt ( ID 3108)\"},{\"value\":3116,\"label\":\"Cream Leather Sneakers ( ID 3116)\"},{\"value\":3119,\"label\":\"Recycled Double Strap Cami ( ID 3119)\"},{\"value\":98,\"label\":\"Gathered knitted t-shirt ( ID 98)\"},{\"value\":3099,\"label\":\"Pom pom cable-knit beanie ( ID 3099)\"}],\"badge_text_color\":\"#ffffff\",\"badge_bg_color\":\"#ff0004\",\"badge_font_width\":\"400\",\"uniqueid\":\"rtsb_repeater_item_2\",\"badge_font_size\":\"\",\"border_radius\":\"\",\"badge_padding\":\"\"}]"
+                "badges_field": "[{\"title\":\"Hot\",\"badge_condition\":\"custom\",\"badge_for\":\"on_sale\",\"badges_type\":\"text\",\"badge_preset\":\"preset2\",\"badges_text\":\"Hot\",\"apply_for\":\"product\",\"applicable_products\":[{\"value\":3108,\"label\":\"Striped cotton linen shirt ( ID 3108)\"},{\"value\":3111,\"label\":\"Medium-comfort jeans ( ID 3111)\"},{\"value\":3118,\"label\":\"Wool slim houndstooth jacket ( ID 3118)\"},{\"value\":3101,\"label\":\"Buttoned texture T-shirt ( ID 3101)\"},{\"value\":3097,\"label\":\"Quilted fur-effect bag ( ID 3097)\"}],\"badge_text_color\":\"#ffffff\",\"badge_bg_color\":\"#ffab02\",\"badge_font_width\":\"400\",\"uniqueid\":\"rtsb_repeater_item_md2xlv6zbh7bu2ajjx\",\"badge_font_size\":\"\",\"border_radius\":\"\",\"badge_padding\":\"\"},{\"title\":\"Sale\",\"badge_condition\":\"custom\",\"badge_for\":\"on_sale\",\"badges_type\":\"text\",\"badge_preset\":\"preset2\",\"badges_text\":\"Sale\",\"apply_for\":\"product\",\"applicable_products\":[{\"value\":3109,\"label\":\"Slim fit structured suit shirt ( ID 3109)\"},{\"value\":3117,\"label\":\"Ninexis Full Size V-Neck ( ID 3117)\"},{\"value\":3101,\"label\":\"Buttoned texture T-shirt ( ID 3101)\"},{\"value\":8233,\"label\":\"Full Wide-striped Sweater (ID#8233)\"}],\"badge_text_color\":\"#ffffff\",\"badge_bg_color\":\"#54a652\",\"badge_font_width\":\"400\",\"uniqueid\":\"rtsb_repeater_item_md2xlv6zsqazgf35vcj\",\"badge_font_size\":\"\",\"border_radius\":\"\",\"badge_padding\":\"\"},{\"title\":\"Discount\",\"badge_condition\":\"dynamic\",\"badge_for\":\"on_sale\",\"badges_type\":\"text\",\"badge_preset\":\"preset2\",\"badges_text\":\"New\",\"show_badges_percent_text\":\"on\",\"apply_for\":\"product\",\"applicable_products\":[{\"value\":658,\"label\":\"Textured cotton T-shirt ( ID 658)\"},{\"value\":3097,\"label\":\"Quilted fur-effect bag ( ID 3097)\"},{\"value\":3108,\"label\":\"Striped cotton linen shirt ( ID 3108)\"},{\"value\":3116,\"label\":\"Cream Leather Sneakers ( ID 3116)\"},{\"value\":3119,\"label\":\"Recycled Double Strap Cami ( ID 3119)\"},{\"value\":98,\"label\":\"Gathered knitted t-shirt ( ID 98)\"},{\"value\":3099,\"label\":\"Pom pom cable-knit beanie ( ID 3099)\"}],\"badge_text_color\":\"#ffffff\",\"badge_bg_color\":\"#ff0004\",\"badge_font_width\":\"400\",\"uniqueid\":\"rtsb_repeater_item_md2xlv6zri2iabepjyo\",\"badge_font_size\":\"\",\"border_radius\":\"\",\"badge_padding\":\"\"}]"
             },
             "customize_my_account": {
                 "active": "on",
@@ -813,7 +820,7 @@
                 "checkout_currency": "customer-selected",
                 "update_currency_on_cart_page": "on",
                 "currency_field_intro": "",
-                "currency_options": "[{\"activate_currency\":\"on\",\"title\":\"CAD\",\"currency_rate\":\"1.44205\",\"currency_position\":\"left\",\"thousand_separator\":\",\",\"decimal_separator\":\".\",\"number_of_decimals\":2,\"uniqueid\":\"rtsb_repeater_item_1\",\"custom_symbol\":\"\"},{\"activate_currency\":\"on\",\"title\":\"AED\",\"currency_rate\":\"3.67300\",\"currency_position\":\"left\",\"thousand_separator\":\",\",\"decimal_separator\":\".\",\"number_of_decimals\":2,\"uniqueid\":\"rtsb_repeater_item_1\",\"custom_symbol\":\"\"},{\"activate_currency\":\"on\",\"title\":\"AUD\",\"currency_rate\":\"1.60077\",\"currency_position\":\"left\",\"thousand_separator\":\",\",\"decimal_separator\":\".\",\"number_of_decimals\":2,\"uniqueid\":\"rtsb_repeater_item_2\",\"custom_symbol\":\"\"}]",
+                "currency_options": "[{\"activate_currency\":\"on\",\"title\":\"CAD\",\"currency_rate\":\"1.37141\",\"currency_position\":\"left\",\"thousand_separator\":\",\",\"decimal_separator\":\".\",\"number_of_decimals\":2,\"uniqueid\":\"rtsb_repeater_item_1\",\"custom_symbol\":\"\"},{\"activate_currency\":\"on\",\"title\":\"AED\",\"currency_rate\":\"3.67304\",\"currency_position\":\"left\",\"thousand_separator\":\",\",\"decimal_separator\":\".\",\"number_of_decimals\":2,\"uniqueid\":\"rtsb_repeater_item_1\",\"custom_symbol\":\"\"},{\"activate_currency\":\"on\",\"title\":\"AUD\",\"currency_rate\":\"1.53234\",\"currency_position\":\"left\",\"thousand_separator\":\",\",\"decimal_separator\":\".\",\"number_of_decimals\":2,\"uniqueid\":\"rtsb_repeater_item_2\",\"custom_symbol\":\"\"}]",
                 "switcher_preset": "preset1",
                 "currency_text_color": "",
                 "currency_active_text_color": "#ff6c23",
@@ -910,7 +917,7 @@
                 "checkout_additional_fields": "[{\"id\":1,\"deletable\":\"no\",\"isEnable\":\"on\",\"label\":\"Order Note\",\"type\":\"textarea\",\"options\":[],\"name\":\"comments\",\"validation\":\"default\",\"placeholder\":\"\",\"isRequired\":\"\",\"default\":\"\",\"custom_class\":\"\"}]"
             },
             "sales_notification": {
-                "active": "",
+                "active": "on",
                 "notification_layout": "style-2",
                 "notification_image": "products-image",
                 "notification_number_of_popups": "100",
@@ -924,7 +931,7 @@
                 "notification_keep_onscreen": "7000",
                 "notification_show_close_button": "",
                 "notification_display_user_name": "",
-                "notification_show_on_mobile": "on",
+                "notification_show_on_mobile": "",
                 "notification_show_processing_order": "on",
                 "notification_enable_product_link": "on",
                 "notification_product_title_max_words": "10",
@@ -962,7 +969,7 @@
                 "counter_text_color": "",
                 "counter_button_margin": "",
                 "campaign_field_intro": "",
-                "campaign_field": "[{\"enable_campaign\":\"on\",\"title\":\"Black Friday \",\"custom_date\":\"on\",\"end_date\":\"2025-03-29 14:24\",\"apply_for\":\"product\",\"applicable_products\":[{\"value\":3101,\"label\":\"Buttoned texture T-shirt ( ID 3101)\"},{\"value\":3992,\"label\":\"CAU Athleta Westlake Cardigan Sweater, Dragonfruit Pink ( ID 3992)\"},{\"value\":3119,\"label\":\"Recycled Double Strap Cami ( ID 3119)\"},{\"value\":3118,\"label\":\"Wool slim houndstooth jacket ( ID 3118)\"}],\"discount_type\":\"percent\",\"discount_amount\":10,\"uniqueid\":\"rtsb_repeater_item_0\"}]"
+                "campaign_field": "[{\"enable_campaign\":\"on\",\"title\":\"Black Friday \",\"custom_date\":\"on\",\"start_date\":\"2025-07-08 15:53\",\"end_date\":\"2027-03-31 14:24\",\"apply_for\":\"product\",\"applicable_products\":[{\"value\":3101,\"label\":\"Buttoned texture T-shirt ( ID 3101)\"},{\"value\":3992,\"label\":\"CAU Athleta Westlake Cardigan Sweater, Dragonfruit Pink ( ID 3992)\"},{\"value\":3119,\"label\":\"Recycled Double Strap Cami ( ID 3119)\"},{\"value\":3118,\"label\":\"Wool slim houndstooth jacket ( ID 3118)\"},{\"value\":5997,\"label\":\"Travel Laptop Backpack ( ID 5997)\"}],\"discount_type\":\"percent\",\"discount_amount\":10,\"uniqueid\":\"rtsb_repeater_item_md2xdzk68hvj90ij1hb\"}]"
             },
             "quick_checkout": {
                 "active": "on",
@@ -1024,7 +1031,7 @@
                 "active": "on",
                 "sticky_settings": "",
                 "sticky_position": "bottom",
-                "visibility_triggers": "200",
+                "visibility_triggers": "822",
                 "show_fullwidth": "",
                 "sticky_bar_width": "1320",
                 "sticky_bar_animation": "slide",
@@ -1034,7 +1041,7 @@
                 "show_product_title": "on",
                 "show_quantity_selector": "on",
                 "show_on_variation": "on",
-                "responsive_visibility": "default",
+                "responsive_visibility": "desktop",
                 "bar_style_intro": "",
                 "sticky_color_scheme": "light",
                 "sticky_bar_primary_color": "#ff6c23",
@@ -1058,6 +1065,60 @@
                 "sticky_bar_button_hover_text_color": "",
                 "sticky_bar_button_bg_color": "",
                 "sticky_bar_button_hover_bg_color": ""
+            },
+            "bulk_discounts": {
+                "general_settings": "",
+                "discount_message_in_product_loop": "",
+                "discount_message_in_product_details": "on",
+                "enable_cart_message": "",
+                "cart_message": "Bulk Discount Applied!!",
+                "disable_coupons": "",
+                "rules_field_intro": "",
+                "rules": "[{\"title\":\"Bulk Discount\",\"apply_for\":\"product\",\"discount_type\":\"percentage\",\"discount_apply_on\":\"regular-price\",\"bulk_discount_condition\":\"5:5|10:7|15:10\",\"user_roles\":[],\"uniqueid\":\"rtsb_repeater_item_md5tndvxvavsa6iqw5\",\"applicable_products\":[{\"value\":8233,\"label\":\"Full Wide-striped Sweater (ID#8233)\"}]}]",
+                "badge_text_color": "",
+                "badge_bg_color": "",
+                "notice_bg_color": "",
+                "notice_border_color": "",
+                "notice_text_color": "",
+                "notice_list_arrow_color": "",
+                "notice_number_color": "#ff6c23",
+                "notice_tooltip_arrow_color": "",
+                "style_settings_product_showcase": "",
+                "showcase_note_font_size": "15",
+                "showcase_note_font_color": "",
+                "showcase_note_margin": "",
+                "style_settings_product_details": "",
+                "details_page_note_font_size": "22",
+                "details_page_note_font_color": "#000000",
+                "details_page_note_margin": "",
+                "active": "on"
+            },
+            "bogo_bxgy_free_gift_discounts": {
+                "general_settings": "",
+                "discount_note_in_product_loop": "",
+                "discount_note_in_product_details": "on",
+                "bxgybogo_cart_message": "Discount Applied On {{bxgy_products}}",
+                "bxgybogo_disable_coupons": "",
+                "bxgybogo_rules_field_intro": "",
+                "bxgybogo_rules": "[{\"title\":\"Buy X Get Y\",\"discount_type\":\"bogo\",\"applicable_product\":[{\"value\":5997,\"label\":\"Travel Laptop Backpack (ID#5997)\"}],\"required_quantity\":1,\"discount_product_quantity\":1,\"discount_calculation\":\"full\",\"user_roles\":[],\"uniqueid\":\"rtsb_repeater_item_md5tvr15sch1ogsgrmc\",\"discount_product\":[{\"value\":5997,\"label\":\"Travel Laptop Backpack (ID#5997)\"}]}]",
+                "style_settings_tooltips": "",
+                "badge_text_color": "",
+                "badge_bg_color": "",
+                "notice_bg_color": "",
+                "notice_border_color": "",
+                "notice_text_color": "",
+                "notice_tooltip_arrow_color": "",
+                "tooltip_product_name_color": "",
+                "tooltip_product_name_hover_color": "",
+                "style_settings_product_showcase": "",
+                "showcase_note_font_size": "15",
+                "showcase_note_font_color": "",
+                "showcase_note_margin": "",
+                "style_settings_product_details": "",
+                "details_page_note_font_size": "22",
+                "details_page_note_font_color": "#010101",
+                "details_page_note_margin": "",
+                "active": "on"
             }
         }
     },
@@ -1067,7 +1128,7 @@
         "settings_migration_v_2_0_4": "2.3.0",
         "rtsb_wishlist_db_version": "1.0.0",
         "rtsb_compare_db_version": "1.0.0",
-        "rtsb_version": "2.5.3",
+        "rtsb_version": "3.0.0",
         "template_settings_migration_v_2_1_16": "2.3.0"
     },
     "rtsb_template_settings": {
@@ -1083,10 +1144,12 @@
         ],
         "rtsb_tb_template_default_product": 5940,
         "rtsb_template_specific_product_set_default_5940": true,
-        "rtsb_template_for_selected_products_5940": [],
+        "rtsb_template_for_selected_products_5940": [
+            3992
+        ],
         "rtsb_template_specific_product_set_default_5990": true,
         "rtsb_template_for_selected_products_5990": [
-            5980
+            8233
         ],
         "rtsb_template_specific_product_set_default_5999": true,
         "rtsb_template_for_selected_products_5999": [

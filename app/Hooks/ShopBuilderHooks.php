@@ -194,21 +194,12 @@ class ShopBuilderHooks {
 			],
 			$fields['layout']['options']
 		);
-		$fields['action_btn_position']['condition'] = [
-			'layout!' => ['fasheno-grid-layout1']
-		];
-		$fields['action_btn_preset']['condition'] = [
-			'layout!' => ['fasheno-grid-layout1']
-		];
-		$fields['ordering_section']['condition'] = [
-			'layout!' => ['fasheno-grid-layout1']
-		];
 
-		if( !empty( $fields['swatch_position'] ) ){
-			$fields['swatch_position']['condition'] = [
-				'layout!' => ['fasheno-grid-layout1']
-			];
-		}
+		$action_btn_presets = $fields['action_btn_preset']['condition']['layout!'];
+		$fields['action_btn_preset']['condition']['layout!'] = array_merge( $action_btn_presets,  ['fasheno-grid-layout1'] );
+
+		$action_btn_positions = $fields['action_btn_position']['condition']['layout!'];
+		$fields['action_btn_position']['condition']['layout!'] = array_merge( $action_btn_positions,  ['fasheno-grid-layout1'] );
 
 		$insert_array = [
 			'fasheno_countdown_wrap_heading' => [
@@ -335,21 +326,12 @@ class ShopBuilderHooks {
 			$fields['layout']['options']
 		);
 
-		$fields['action_btn_position']['condition'] = [
-			'layout!' => ['fasheno-slider-layout1']
-		];
-		$fields['action_btn_preset']['condition'] = [
-			'layout!' => ['fasheno-slider-layout1']
-		];
-		$fields['ordering_section']['condition'] = [
-			'layout!' => ['fasheno-slider-layout1']
-		];
+		$action_btn_presets = $fields['action_btn_preset']['condition']['layout!'];
+		$fields['action_btn_preset']['condition']['layout!'] = array_merge( $action_btn_presets,  ['fasheno-slider-layout1'] );
 
-		if( !empty( $fields['swatch_position'] ) ){
-			$fields['swatch_position']['condition'] = [
-				'layout!' => ['fasheno-slider-layout1']
-			];
-		}
+		$action_btn_positions = $fields['action_btn_position']['condition']['layout!'];
+		$fields['action_btn_position']['condition']['layout!'] = array_merge( $action_btn_positions,  ['fasheno-slider-layout1'] );
+
 		return $fields;
 	}
 

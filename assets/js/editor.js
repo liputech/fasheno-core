@@ -2,7 +2,7 @@
  * Elementor Editor Script
  */
 
-/* global rtsbTemplateBuilderEditorScript, rtSelect2Obj */
+/* global rtsbTemplateBuilderEditorScript, rtThemeSelect2Obj */
 
 'use strict';
 
@@ -18,15 +18,13 @@ const rtsbEditorHelpers = {
     rtSelect2Init: (event, obj, $) => {
         const rtSelect = '#elementor-control-default-' + obj.data._cid;
 
-        console.log(rtSelect2Obj.ajaxurl)
-
         setTimeout(function () {
             const IDSelect2 = $(rtSelect).select2({
                 minimumInputLength: obj.data.minimum_input_length,
                 maximumSelectionLength: obj.data.maximum_selection_length ?? -1,
                 allowClear: true,
                 ajax: {
-                    url: rtSelect2Obj.ajaxurl,
+                    url: rtThemeSelect2Obj.ajaxurl,
                     dataType: 'json',
                     delay: 250,
                     method: 'POST',
@@ -42,7 +40,7 @@ const rtsbEditorHelpers = {
                 },
                 initSelection(element, callback) {
                     if (!obj.multiple) {
-                        callback({id: '', text: rtSelect2Obj.search_text});
+                        callback({id: '', text: rtThemeSelect2Obj.search_text});
                     } else {
                         callback({id: 9999, text: 'search'});
                     }
@@ -67,7 +65,7 @@ const rtsbEditorHelpers = {
                         $.ajax({
                             method: 'POST',
                             url:
-                                rtSelect2Obj.ajaxurl +
+                                rtThemeSelect2Obj.ajaxurl +
                                 '?action=rt_select2_get_title',
                             data: {
                                 post_type: obj.data.source_type,

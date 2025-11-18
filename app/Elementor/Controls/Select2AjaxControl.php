@@ -31,7 +31,7 @@ class Select2AjaxControl extends Base_Data_Control {
 		wp_enqueue_script( 'fasheno-editor-script' );
 		wp_localize_script(
 			'fasheno-editor-script',
-			'rtSelect2Obj',
+			'rtThemeSelect2Obj',
 			[
 				'ajaxurl'     => esc_url( admin_url( 'admin-ajax.php' ) ),
 				'search_text' => esc_html__( 'Please Select', 'fasheno-core' ),

@@ -227,9 +227,11 @@ class ElmentorBuilderController {
 
         <?php fasheno_mobile_menu_icons_group(); ?>
 
-        <header id="masthead" class="site-header headroom fasheno-header-builder" role="banner">
+        <header id="masthead" class="site-header sticky-headroom headroom fasheno-header-builder" role="banner">
 			<?php Builder::get_elementor_content( 'header' ); ?>
         </header>
+
+        <div class="fixed-header-space"></div>
 
 		<?php get_template_part( 'views/header/offcanvas', 'drawer' ); ?>
 
