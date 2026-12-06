@@ -4,11 +4,11 @@
  *
  * This file contains WooCommerce-specific functionality.
  *
- * @package RT\Sportfy\DemoImporter
+ * @package RT\Fasheno\DemoImporter
  */
 // phpcs:disable WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedNamespaceFound
-namespace RT\Sportfy\DemoImporter\Handlers;
-use RT\Sportfy\DemoImporter\Utils;
+namespace RT\Fasheno\DemoImporter\Handlers;
+use RT\Fasheno\DemoImporter\Utils;
 
 // Do not allow directly accessing this file.
 if ( ! defined( 'ABSPATH' ) ) {

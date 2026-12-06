@@ -4,12 +4,12 @@
  *
  * This file contains the core functionality of the demo importer.
  *
- * @package RT\Sportfy\DemoImporter
+ * @package RT\Fasheno\DemoImporter
  */
 // phpcs:disable WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedNamespaceFound
-namespace RT\Sportfy\DemoImporter;
-use RT\Sportfy\DemoImporter\Utils;
-use RT\Sportfy\DemoImporter\Handlers\WooHandler;
+namespace RT\Fasheno\DemoImporter;
+use RT\Fasheno\DemoImporter\Utils;
+use RT\Fasheno\DemoImporter\Handlers\WooHandler;
 // Do not allow directly accessing this file.
 if ( ! defined( 'ABSPATH' ) ) {
 	exit( 'This script cannot be accessed directly.' );
@@ -106,7 +106,8 @@ class Core {
 			'themeName'             => $this->config['theme_name'],
 			'themeSlug'             => $this->config['theme_slug'],
 			'multipleZip'           => false,
-			'demoZip'               => $this->utils->get_demo_asset_url( $this->config['demo_content_zip'] ),
+			//'demoZip'               => $this->utils->get_demo_asset_url( $this->config['demo_content_zip'] ),
+			'demoZip'               => esc_url( $this->config['demo_content_zip'] ),
 			'blogSlug'              => $this->config['blog_slug'],
 			'urlToReplace'          => $this->config['demo_url'],
 			'replaceCommenterEmail' => $this->config['commenter_email'] ?? '',

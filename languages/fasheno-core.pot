@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fasheno Core\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-01-29 04:02+0000\n"
+"POT-Creation-Date: 2026-12-06 09:38+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: \n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Loco https://localise.biz/\n"
-"X-Loco-Version: 2.7.1; wp-6.7.1\n"
+"X-Loco-Version: 2.8.10; wp-7.1.5; php-8.1.23\n"
 "X-Domain: fasheno-core"
 
 #: app/Elementor/Widgets/ContactInfo.php:144
@@ -597,8 +597,8 @@ msgstr ""
 msgid "Border Height"
 msgstr ""
 
-#: app/Hooks/ShopBuilderHooks.php:123 app/Hooks/ShopBuilderHooks.php:163
-#: app/Hooks/ShopBuilderHooks.php:242 app/Elementor/Widgets/InfoBox.php:503
+#: app/Hooks/ShopBuilderHooks.php:124 app/Hooks/ShopBuilderHooks.php:164
+#: app/Hooks/ShopBuilderHooks.php:235 app/Elementor/Widgets/InfoBox.php:503
 #: app/Elementor/Widgets/InfoBox.php:868 app/Elementor/Widgets/InfoBox.php:1230
 #: app/Elementor/Widgets/Post.php:807 app/Elementor/Widgets/ContactInfo.php:479
 #: app/Elementor/Widgets/PostSlider.php:713
@@ -1250,7 +1250,7 @@ msgstr ""
 msgid "Count Width"
 msgstr ""
 
-#: app/Hooks/ShopBuilderHooks.php:218
+#: app/Hooks/ShopBuilderHooks.php:211
 msgid "Countdown Wrapper"
 msgstr ""
 
@@ -1351,10 +1351,6 @@ msgstr ""
 #: app/Controllers/PostMetaController.php:249
 #: app/Controllers/PostMetaController.php:259
 msgid "Default from customizer"
-msgstr ""
-
-#: demo-content/demo-content.php:65
-msgid "Default Home"
 msgstr ""
 
 #: app/Helpers.php:163
@@ -1754,7 +1750,7 @@ msgstr ""
 msgid "Fasheno Layout 2"
 msgstr ""
 
-#: app/Hooks/ShopBuilderHooks.php:148
+#: app/Hooks/ShopBuilderHooks.php:149
 msgid "Fasheno Single Category Layout 1"
 msgstr ""
 
@@ -1780,30 +1776,6 @@ msgstr ""
 
 #: app/Api/Widgets/Search_Widget.php:17
 msgid "Fasheno: Search"
-msgstr ""
-
-#: demo-content/demo-content.php:72
-msgid "Fashion Home_02"
-msgstr ""
-
-#: demo-content/demo-content.php:79
-msgid "Fashion Home_03"
-msgstr ""
-
-#: demo-content/demo-content.php:86
-msgid "Fashion Home_04"
-msgstr ""
-
-#: demo-content/demo-content.php:93
-msgid "Fashion Home_05"
-msgstr ""
-
-#: demo-content/demo-content.php:100
-msgid "Fashion Home_06"
-msgstr ""
-
-#: demo-content/demo-content.php:107
-msgid "Fashion Home_07"
 msgstr ""
 
 #: app/Elementor/Widgets/Title.php:170 app/Elementor/Widgets/Title.php:184
@@ -2228,34 +2200,6 @@ msgstr ""
 msgid "Holiday Offers"
 msgstr ""
 
-#: demo-content/demo-content.php:66
-msgid "Home 01"
-msgstr ""
-
-#: demo-content/demo-content.php:73
-msgid "Home 02"
-msgstr ""
-
-#: demo-content/demo-content.php:80
-msgid "Home 03"
-msgstr ""
-
-#: demo-content/demo-content.php:87
-msgid "Home 04"
-msgstr ""
-
-#: demo-content/demo-content.php:94
-msgid "Home 05"
-msgstr ""
-
-#: demo-content/demo-content.php:101
-msgid "Home 06"
-msgstr ""
-
-#: demo-content/demo-content.php:108
-msgid "Home 07"
-msgstr ""
-
 #: app/Elementor/Widgets/ContactInfo.php:214
 msgid "Horizontal"
 msgstr ""
@@ -2554,7 +2498,7 @@ msgstr ""
 msgid "Image overlay display media device max-width: 1024px"
 msgstr ""
 
-#: app/Hooks/ShopBuilderHooks.php:110
+#: app/Hooks/ShopBuilderHooks.php:111
 msgid "Image Padding"
 msgstr ""
 
@@ -2604,10 +2548,6 @@ msgstr ""
 
 #: app/Elementor/Widgets/InfoBox.php:643
 msgid "Image Wrapper Width / Height"
-msgstr ""
-
-#: demo-content/demo-content.php:533 demo-content/demo-content.php:534
-msgid "Import Demo Data"
 msgstr ""
 
 #: app/Elementor/Widgets/InfoBox.php:31
@@ -3509,7 +3449,7 @@ msgstr ""
 msgid "Overlay Color"
 msgstr ""
 
-#: app/Hooks/ShopBuilderHooks.php:233 app/Elementor/Widgets/IconLists.php:405
+#: app/Hooks/ShopBuilderHooks.php:226 app/Elementor/Widgets/IconLists.php:405
 #: app/Elementor/Widgets/SpecialOffer.php:267
 #: app/Elementor/Widgets/SpecialOffer.php:446
 #: app/Elementor/Widgets/SpecialOffer.php:512

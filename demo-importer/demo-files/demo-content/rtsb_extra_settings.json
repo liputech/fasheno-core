@@ -1,9 +1,9 @@
 {
-    "rtsb_plugin_activation_time": 1739177527,
-    "settings_migration_v_2_0_4": "2.6.0",
+    "rtsb_plugin_activation_time": 1729764008,
+    "rtsbpro_version": "3.4.1",
+    "settings_migration_v_2_0_4": "2.3.0",
     "rtsb_wishlist_db_version": "1.0.0",
     "rtsb_compare_db_version": "1.0.0",
-    "rtsbpro_version": "2.6.0",
     "rtsb_version": "3.4.5",
-    "template_settings_migration_v_2_1_16": "2.6.0"
+    "template_settings_migration_v_2_1_16": "2.3.0"
 }

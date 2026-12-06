@@ -1,5 +1,4 @@
 {
-    "tooltip": "1",
     "style": "rounded",
     "attribute_on_click_behavior": "1",
     "single_swatches_display_limit": "0",
@@ -47,6 +46,7 @@
     "_last_active_tab": "general",
     "license_status": "",
     "default_dropdown_to": "button",
+    "tooltip": "0",
     "shape_style_checkmark": "0",
     "enable_archive_variation_url": "0",
     "enable_ajax_archive_variation": "0",

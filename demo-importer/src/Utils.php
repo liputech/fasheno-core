@@ -4,10 +4,10 @@
  *
  * This file contains utility functions.
  *
- * @package RT\Sportfy\DemoImporter
+ * @package RT\Fasheno\DemoImporter
  */
 // phpcs:disable WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedNamespaceFound
-namespace RT\Sportfy\DemoImporter;
+namespace RT\Fasheno\DemoImporter;
 // Do not allow directly accessing this file.
 if ( ! defined( 'ABSPATH' ) ) {
 	exit( 'This script cannot be accessed directly.' );

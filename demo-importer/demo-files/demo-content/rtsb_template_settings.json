@@ -1,64 +1,54 @@
 {
-    "rtsb_tb_template_default_shop": 4712,
+    "rtsb_tb_template_default_shop": 3308,
     "rtsb_tb_template_default_archive": "",
-    "rtsb_template_specific_category_set_default_4712": true,
-    "rtsb_template_for_selected_category_4712": [
-        "skating"
+    "rtsb_template_specific_category_set_default_3316": true,
+    "rtsb_template_for_selected_category_3316": [
+        "accessories"
     ],
-    "rtsb_template_specific_category_set_default_4719": true,
-    "rtsb_template_for_selected_category_4719": [
-        "surfboards"
+    "rtsb_template_specific_category_set_default_3325": true,
+    "rtsb_template_for_selected_category_3325": [
+        "women-fashion"
     ],
-    "rtsb_template_specific_category_set_default_4734": true,
-    "rtsb_template_for_selected_category_4734": [
-        "cycle-accessories"
+    "rtsb_tb_template_default_product": 5940,
+    "rtsb_template_specific_product_set_default_5940": true,
+    "rtsb_template_for_selected_products_5940": [
+        3992
     ],
-    "rtsb_template_specific_category_set_default_4735": true,
-    "rtsb_template_for_selected_category_4735": [
-        "shoes"
+    "rtsb_template_specific_product_set_default_5990": true,
+    "rtsb_template_for_selected_products_5990": [
+        8233
     ],
-    "rtsb_template_specific_category_set_default_4744": true,
-    "rtsb_template_for_selected_category_4744": [
-        "gym-equipments"
+    "rtsb_template_specific_product_set_default_5999": true,
+    "rtsb_template_for_selected_products_5999": [
+        5997
     ],
-    "rtsb_template_specific_category_set_default_4707": true,
-    "rtsb_template_for_selected_category_4707": [
-        "skating"
+    "rtsb_template_specific_product_set_default_6041": true,
+    "rtsb_template_for_selected_products_6041": [
+        6039
     ],
-    "rtsb_tb_template_default_product": 5104,
-    "rtsb_template_specific_product_set_default_5115": true,
-    "rtsb_template_for_selected_products_5115": [
-        4239
+    "rtsb_tb_template_default_cart": 6105,
+    "rtsb_tb_template_default_checkout": 6108,
+    "rtsb_tb_template_default_myaccount_dashboard": 6111,
+    "rtsb_tb_template_default_myaccount_order": 6112,
+    "rtsb_tb_template_default_myaccount_downloads": 6114,
+    "rtsb_tb_template_default_myaccount_address": 6115,
+    "rtsb_tb_template_default_myaccount_edit_billing_address": 6118,
+    "rtsb_tb_template_default_myaccount_edit_shipping_address": 6119,
+    "rtsb_tb_template_default_myaccount_edit_details": 6120,
+    "rtsb_tb_template_default_myaccount_order_details": 6121,
+    "rtsb_tb_template_default_order_thank_you": 6123,
+    "rtsb_tb_template_default_myaccount_auth": 6124,
+    "rtsb_template_specific_category_set_default_6128": true,
+    "rtsb_template_for_selected_category_6128": [
+        "man-fashion"
     ],
-    "rtsb_template_specific_product_set_default_5119": true,
-    "rtsb_template_for_selected_products_5119": [
-        4419
+    "rtsb_tb_template_default_quick_view": "",
+    "rtsb_template_specific_product_set_default_7293": true,
+    "rtsb_template_for_selected_products_7293": [
+        3116
     ],
-    "rtsb_template_specific_product_set_default_5123": true,
-    "rtsb_template_for_selected_products_5123": [
-        3628
-    ],
-    "rtsb_template_specific_product_set_default_5127": true,
-    "rtsb_template_for_selected_products_5127": [
-        4760
-    ],
-    "rtsb_tb_template_default_cart": 5174,
-    "rtsb_tb_template_default_checkout": 5175,
-    "rtsb_tb_template_default_myaccount_dashboard": 5176,
-    "rtsb_tb_template_default_myaccount_order": 5183,
-    "rtsb_tb_template_default_myaccount_downloads": 5184,
-    "rtsb_tb_template_default_myaccount_address": 5185,
-    "rtsb_tb_template_default_myaccount_edit_billing_address": 5187,
-    "rtsb_tb_template_default_myaccount_edit_shipping_address": 5188,
-    "rtsb_tb_template_default_myaccount_edit_details": 5189,
-    "rtsb_tb_template_default_myaccount_order_details": 5190,
-    "rtsb_tb_template_default_myaccount_auth": 5192,
-    "rtsb_template_specific_product_set_default_5195": true,
-    "rtsb_template_for_selected_products_5195": [
-        3139
-    ],
-    "rtsb_template_specific_product_set_default_5810": true,
-    "rtsb_template_for_selected_products_5810": [
-        4751
+    "rtsb_template_specific_product_set_default_7304": true,
+    "rtsb_template_for_selected_products_7304": [
+        6187
     ]
 }

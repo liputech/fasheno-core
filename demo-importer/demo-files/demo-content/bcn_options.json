@@ -1,4 +1,5 @@
 {
-    "Hhome_template": "<span property=\"itemListElement\" typeof=\"ListItem\"><a property=\"item\" typeof=\"WebPage\" title=\"Go to %title%.\" href=\"%link%\" class=\"%type%\" bcn-aria-current><span property=\"name\">Home</span></a><meta property=\"position\" content=\"%position%\"></span>",
-    "bpost_page_hierarchy_parent_first": true
+    "Hhome_template": "<span property=\"itemListElement\" typeof=\"ListItem\"><a property=\"item\" typeof=\"WebPage\" title=\"Go to %title%.\" href=\"%link%\" class=\"%type%\" bcn-aria-current><span property=\"name\">Fasheno</span></a><meta property=\"position\" content=\"%position%\"></span>",
+    "bpost_page_hierarchy_parent_first": true,
+    "bpost_product_variation_hierarchy_display": false
 }

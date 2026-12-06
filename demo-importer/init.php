@@ -2,9 +2,9 @@
 /**
  * Demo Importer Initialization
  *
- * This file initializes the easy demo importer.
+ * This file initializes the Easy Demo Importer integration.
  *
- * @package RT\Sportfy\DemoImporter
+ * @package RT\Fasheno\DemoImporter
  */
 
 // Do not allow directly accessing this file.
@@ -12,12 +12,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit( 'This script cannot be accessed directly.' );
 }
 
-if ( ! defined( 'RT_SPORTFY_DEMO_IMPORTER_PATH' ) ) {
-	define( 'RT_SPORTFY_DEMO_IMPORTER_PATH', __DIR__ );
+if ( ! defined( 'FASHENO_DEMO_IMPORTER_PATH' ) ) {
+	define( 'FASHENO_DEMO_IMPORTER_PATH', __DIR__ );
 }
 
-if ( ! defined( 'RT_SPORTFY_DEMO_IMPORTER_URL' ) ) {
-	define( 'RT_SPORTFY_DEMO_IMPORTER_URL', plugin_dir_url( __FILE__ ) );
+if ( ! defined( 'FASHENO_DEMO_IMPORTER_URL' ) ) {
+	define( 'FASHENO_DEMO_IMPORTER_URL', plugin_dir_url( __FILE__ ) );
 }
 // phpcs:disable WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound
 /**
@@ -26,7 +26,7 @@ if ( ! defined( 'RT_SPORTFY_DEMO_IMPORTER_URL' ) ) {
 spl_autoload_register(
 	function ( $class ) {
 		$namespaces = [
-			'RT\\Sportfy\\DemoImporter\\' => __DIR__ . '/src/',
+			'RT\\Fasheno\\DemoImporter\\' => __DIR__ . '/src/',
 		];
 
 		foreach ( $namespaces as $namespace => $base_dir ) {
@@ -70,8 +70,8 @@ $demo_config = array_merge(
 	[
 		'theme_name'       => $theme_name,
 		'theme_slug'       => $theme_slug,
-		'demo_content_dir' => RT_SPORTFY_DEMO_IMPORTER_PATH,
-		'demo_content_url' => RT_SPORTFY_DEMO_IMPORTER_URL,
+		'demo_content_dir' => FASHENO_DEMO_IMPORTER_PATH,
+		'demo_content_url' => FASHENO_DEMO_IMPORTER_URL,
 		'commenter_email'  => get_option( 'admin_email' ),
 	],
 	$demo_config
@@ -79,7 +79,7 @@ $demo_config = array_merge(
 
 // Initialize the demo importer.
 try {
-	new RT\Sportfy\DemoImporter\Core( $demo_config );
+	new RT\Fasheno\DemoImporter\Core( $demo_config );
 } catch ( Exception $e ) {
 	wp_die( 'Failed to initialize Demo Importer: ' . esc_html( $e->getMessage() ) );
 }

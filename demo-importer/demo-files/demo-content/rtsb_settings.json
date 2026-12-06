@@ -4,10 +4,11 @@
             "active": "",
             "notification_intro": "",
             "notification_position": "top-right",
-            "notification_color": "#111111",
-            "notification_btn_color": "#111111",
-            "notification_bg": "",
-            "hide_notification": ""
+            "notification_color": "#ff6c23",
+            "notification_btn_color": "#666666",
+            "notification_bg": "#f8f8f8",
+            "hide_notification": "",
+            "notification_timeOut": "5"
         },
         "social_share": {
             "active": "",
@@ -185,8 +186,26 @@
             "enable_optimization": "on",
             "load_elementor_scripts": "on",
             "context_asset_loading": "on",
+            "active": "",
             "wp_rocket_compatibility": "",
             "remove_pre_loader": ""
+        },
+        "ai_implementation": {
+            "active": "",
+            "data_ai_feature_beta_message": "",
+            "ai_tools": "",
+            "gpt_models": "gpt-4o",
+            "gpt_max_token": "200",
+            "gemini_max_token": "200",
+            "deepseek_models": "gpt-4o",
+            "deepseek_max_token": "200",
+            "enable_semantic_search": "",
+            "minimum_matching_percentage": "40",
+            "data_training": "",
+            "data_training_note_gemini": "",
+            "data_training_note_openai": "",
+            "data_training_note_missing_openai_key": "",
+            "data_training_note_missing_gemneni_key": ""
         }
     },
     "elements": {
@@ -289,19 +308,10 @@
         "products_slider": {
             "active": "on"
         },
-        "highlighted_product": {
-            "active": "on"
-        },
         "products_single_cateogory": {
             "active": "on"
         },
         "product_cateogories": {
-            "active": "on"
-        },
-        "product_lookbook": {
-            "active": "on"
-        },
-        "rtsb_wishlist": {
             "active": "on"
         },
         "social_share": {
@@ -313,58 +323,10 @@
         "product_notice": {
             "active": "on"
         },
-        "advanced_heading": {
+        "rtsb_wishlist": {
             "active": "on"
         },
-        "dropcaps": {
-            "active": "on"
-        },
-        "shopbuilder_button": {
-            "active": "on"
-        },
-        "shopbuilder_cta": {
-            "active": "on"
-        },
-        "shopbuilder_info_box": {
-            "active": "on"
-        },
-        "shopbuilder_flip_box": {
-            "active": "on"
-        },
-        "shopbuilder_pricing_table": {
-            "active": "on"
-        },
-        "image_hotspots": {
-            "active": "on"
-        },
-        "shopbuilder_counter": {
-            "active": "on"
-        },
-        "shopbuilder_countdown": {
-            "active": "on"
-        },
-        "shopbuilder_progress_bar": {
-            "active": "on"
-        },
-        "image_accordion": {
-            "active": "on"
-        },
-        "shopbuilder_faq": {
-            "active": "on"
-        },
-        "logo_slider_and_grid": {
-            "active": "on"
-        },
-        "testimonial": {
-            "active": "on"
-        },
-        "team_member": {
-            "active": "on"
-        },
-        "post_grid": {
-            "active": "on"
-        },
-        "post_list": {
+        "highlighted_product": {
             "active": "on"
         },
         "qv_product_title": {
@@ -511,9 +473,6 @@
         "order_shipping_address": {
             "active": "on"
         },
-        "order_custom_fields_data": {
-            "active": "on"
-        },
         "account_navigation_edit_shipping": {
             "active": "on"
         },
@@ -576,6 +535,102 @@
         },
         "account_lost_password": {
             "active": "on"
+        },
+        "product_lookbook": {
+            "active": "on"
+        },
+        "advanced_heading": {
+            "active": "on"
+        },
+        "dropcaps": {
+            "active": "on"
+        },
+        "shopbuilder_button": {
+            "active": "on"
+        },
+        "shopbuilder_cta": {
+            "active": "on"
+        },
+        "shopbuilder_info_box": {
+            "active": "on"
+        },
+        "shopbuilder_flip_box": {
+            "active": "on"
+        },
+        "shopbuilder_pricing_table": {
+            "active": "on"
+        },
+        "image_hotspots": {
+            "active": "on"
+        },
+        "shopbuilder_counter": {
+            "active": "on"
+        },
+        "shopbuilder_countdown": {
+            "active": "on"
+        },
+        "shopbuilder_progress_bar": {
+            "active": "on"
+        },
+        "image_accordion": {
+            "active": "on"
+        },
+        "shopbuilder_faq": {
+            "active": "on"
+        },
+        "logo_slider_and_grid": {
+            "active": "on"
+        },
+        "testimonial": {
+            "active": "on"
+        },
+        "team_member": {
+            "active": "on"
+        },
+        "post_grid": {
+            "active": "on"
+        },
+        "post_list": {
+            "active": "on"
+        },
+        "order_custom_fields_data": {
+            "active": "on"
+        },
+        "product_qr_code": {
+            "active": "on"
+        },
+        "category_showcase_tabs": {
+            "active": "on"
+        },
+        "coupon_list": {
+            "active": "on"
+        },
+        "hero_slider": {
+            "active": "on"
+        },
+        "advanced_ajax_search": {
+            "active": "on"
+        },
+        "save_for_buy_later": {
+            "active": "on"
+        },
+        "product_filters": {
+            "active": "on"
+        },
+        "save_for_later_preview": {
+            "active": "on"
+        },
+        "order_pay_form": {
+            "active": "on"
+        },
+        "account_avatar": {
+            "active": "on"
+        },
+        "account_payment_methods": {
+            "active": "on"
+        },
+        "account_add_payment_method": {
+            "active": "on"
         }
     },
     "modules": {
@@ -613,14 +668,18 @@
             "notice_added_text": "Product added!",
             "notice_removed_text": "Product removed!",
             "browse_list_text": "Browse Wishlist",
-            "page": "",
+            "page": "99",
             "page_show_fields": [
                 "info",
                 "price",
                 "availability",
                 "add_to_cart",
                 "remove"
-            ]
+            ],
+            "shortcode_list_heading": "",
+            "shortcode_wishlist_table": "",
+            "shortcode_wishlist_button": "",
+            "shortcode_wishlist_counter": ""
         },
         "compare": {
             "active": "on",
@@ -640,7 +699,7 @@
             "notice_added_text": "Product added!",
             "notice_removed_text": "Product removed!",
             "browse_list_text": "Browse Compare",
-            "page": "",
+            "page": "100",
             "max_limit": 10,
             "page_show_fields": [
                 "title",
@@ -663,7 +722,7 @@
         "mini_cart": {
             "active": "on",
             "mini_cart_wrapper_heading": "",
-            "mini_cart_drawer_style": "style1",
+            "mini_cart_drawer_style": "style3",
             "mini_cart_open_style": "open-always",
             "mini_cart_position": "left_center",
             "mini_cart_extra_field_visibility": "on",
@@ -687,9 +746,10 @@
             "mini_cart_float_bg": "",
             "mini_cart_float_bg_hover": "",
             "mini_cart_btn_width": 0,
-            "mini_cart_float_btn_radius": "0",
-            "mini_cart_primary": "#9ef01a",
-            "mini_cart_secondary": "#111111"
+            "mini_cart_float_btn_radius": "",
+            "mini_cart_primary": "#ff6c23",
+            "mini_cart_secondary": "#010101",
+            "mini_cart_hide_when_empty": ""
         },
         "product_size_chart": {
             "active": "on",
@@ -699,7 +759,7 @@
             "product_hook_priority": "",
             "size_chart_button_action": "popups",
             "chart_field_intro": "",
-            "chart_field": "[{\"title\":\"See Size Chart\",\"apply_for\":\"product\",\"applicable_products\":[{\"value\":4563,\"label\":\"Multi Functional Waist Slimming Presser Sports Fitness Equipment ( ID 4563)\"},{\"value\":4419,\"label\":\"ISUP Drop Stitch Wakeboard ( ID 4419)\"},{\"value\":3628,\"label\":\"Sustainable Shoes ( ID 3628)\"},{\"value\":4760,\"label\":\"Ultra Helmet Protection ( ID 4760)\"},{\"value\":3139,\"label\":\"Down Winter Jacket ( ID 3139)\"}],\"exclude_product\":[],\"size_chart_image\":{\"id\":5105,\"source\":\"https:\\/\\/www.radiustheme.com\\/demo\\/wordpress\\/themes\\/sportfy\\/wp-content\\/uploads\\/2025\\/03\\/sb-product-size-chart.webp\"},\"uniqueid\":\"m85mpjcjljt0h4shj7c\"}]",
+            "chart_field": "[{\"title\":\"Size Guide\",\"apply_for\":\"product\",\"applicable_products\":[{\"value\":3992,\"label\":\"CAU Athleta Westlake Cardigan Sweater, Dragonfruit Pink ( ID 3992)\"},{\"value\":5997,\"label\":\"Travel Laptop Backpack ( ID 5997)\"},{\"value\":6039,\"label\":\"EUC Athleta Westlake Cardigan Sweater, Dragonfruit Pink ( ID 6039)\"},{\"value\":3116,\"label\":\"Cream Leather Sneakers ( ID 3116)\"},{\"value\":8233,\"label\":\"Full Wide-striped Sweater ( ID 8233)\"},{\"value\":6187,\"label\":\"Leather Women's Tote Bag ( ID 6187)\"}],\"size_chart_image\":{\"id\":7292,\"source\":\"https:\\/\\/www.radiustheme.com\\/demo\\/wordpress\\/themes\\/fasheno\\/wp-content\\/uploads\\/2025\\/01\\/sb-product-size-chart.webp\"},\"uniqueid\":\"rtsb_repeater_item_0\"}]",
             "size_chart_button_height": "",
             "size_chart_wrapper_padding": "",
             "size_chart_wrapper_margin": "",
@@ -707,7 +767,7 @@
             "size_chart_button_text_color": "",
             "size_chart_button_background_hover_color": "",
             "size_chart_button_text_hover_color": "",
-            "size_chart_button_text": "See Size Chart"
+            "size_chart_button_text": "Size Chart"
         },
         "product_badges": {
             "active": "on",
@@ -718,21 +778,23 @@
             "general_options": "",
             "loop_group_position": "above_image",
             "loop_custom_hook_name": "",
+            "loop_priority_note": "",
             "group_position_hook_priority": "",
             "group_badge_position": "top-left",
             "product_options": "",
             "product_page_group_position": "custom",
             "product_page_badges_shortcode": "",
             "product_page_custom_hook_name": "",
+            "product_page_priority_note": "",
             "product_page_group_hook_priority": "",
             "product_page_group_badge_position": "top-left",
             "badges_field_intro": "",
-            "badges_field": "[{\"title\":\"Sale\",\"badge_condition\":\"custom\",\"badge_for\":\"on_sale\",\"badges_type\":\"text\",\"badge_preset\":\"preset1\",\"badges_text\":\"Sale!\",\"apply_for\":\"product\",\"applicable_products\":[{\"value\":3125,\"label\":\"Makcon Skating Shoes ( ID 3125)\"},{\"value\":3123,\"label\":\"Ultra Protection Helmet ( ID 3123)\"},{\"value\":3117,\"label\":\"Casual Laptop Backpack ( ID 3117)\"},{\"value\":3627,\"label\":\"Extream Comfort Shoes ( ID 3627)\"},{\"value\":3625,\"label\":\"Regular Comfort Sneakers ( ID 3625)\"},{\"value\":3650,\"label\":\"Sports Water Bottle ( ID 3650)\"},{\"value\":4106,\"label\":\"Leg Machines Gym ( ID 4106)\"},{\"value\":4110,\"label\":\"Strap College Athletic  ( ID 4110)\"},{\"value\":4245,\"label\":\"160mm Disc Brake Rotor 2 Packs Stainless Steel ( ID 4245)\"},{\"value\":4235,\"label\":\"Bicycle Bike Helmets LED Taillight Urban Commuting ( ID 4235)\"},{\"value\":4243,\"label\":\"Bicycle Light Night Riding Outdoor ( ID 4243)\"},{\"value\":4424,\"label\":\"Premium Long Surfboard ( ID 4424)\"},{\"value\":4421,\"label\":\"Surf Board Inflatable ( ID 4421)\"},{\"value\":4563,\"label\":\"Multi Functional Waist Slimming Presser Sports Fitness Equipment ( ID 4563)\"}],\"badge_text_color\":\"#111111\",\"badge_bg_color\":\"#fff0f0\",\"badge_font_width\":\"400\",\"uniqueid\":\"rtsb_repeater_item_mgj2kqvytrmujsm9vg\",\"badge_font_size\":\"\",\"border_radius\":\"\",\"badge_padding\":\"\"},{\"title\":\"New\",\"badge_condition\":\"custom\",\"badge_for\":\"on_sale\",\"badges_type\":\"text\",\"badge_preset\":\"preset1\",\"badges_text\":\"New\",\"apply_for\":\"product\",\"applicable_products\":[{\"value\":3135,\"label\":\"Professional Skateboard ( ID 3135)\"},{\"value\":3139,\"label\":\"Down Winter Jacket ( ID 3139)\"},{\"value\":3628,\"label\":\"Sustainable Shoes ( ID 3628)\"},{\"value\":3626,\"label\":\"Running Sports Shoes ( ID 3626)\"},{\"value\":3652,\"label\":\"Pink Color Bagpack ( ID 3652)\"},{\"value\":4107,\"label\":\"Adjustable Resistance Band ( ID 4107)\"},{\"value\":4237,\"label\":\"Oversize Thickened Absorbing Ball Memory ( ID 4237)\"},{\"value\":4239,\"label\":\"Oversize Thickened Absorbing Ball Area kearninty Memory ( ID 4239)\"},{\"value\":4241,\"label\":\"Smart Ultra Bright Light Rechargeable ( ID 4241)\"},{\"value\":4236,\"label\":\"Bike Frame Performance 700C 49\\/51\\/54\\/58cm ( ID 4236)\"},{\"value\":4419,\"label\":\"ISUP Drop Stitch Wakeboard ( ID 4419)\"},{\"value\":4427,\"label\":\"Minikaso Fish Surfboard ( ID 4427)\"}],\"badge_text_color\":\"#111111\",\"badge_bg_color\":\"#ffffff\",\"badge_font_width\":\"400\",\"uniqueid\":\"rtsb_repeater_item_mgj2kqvz5kvgow7zkg\",\"badge_font_size\":\"\",\"border_radius\":\"\",\"badge_padding\":\"\"}]"
+            "badges_field": "[{\"title\":\"Hot\",\"badge_condition\":\"custom\",\"badge_for\":\"on_sale\",\"badges_type\":\"text\",\"badge_preset\":\"preset2\",\"badges_text\":\"Hot\",\"apply_for\":\"product\",\"applicable_products\":[{\"value\":3108,\"label\":\"Striped cotton linen shirt ( ID 3108)\"},{\"value\":3111,\"label\":\"Medium-comfort jeans ( ID 3111)\"},{\"value\":3118,\"label\":\"Wool slim houndstooth jacket ( ID 3118)\"},{\"value\":3101,\"label\":\"Buttoned texture T-shirt ( ID 3101)\"},{\"value\":3097,\"label\":\"Quilted fur-effect bag ( ID 3097)\"}],\"badge_text_color\":\"#ffffff\",\"badge_bg_color\":\"#ffab02\",\"badge_font_width\":\"400\",\"uniqueid\":\"rtsb_repeater_item_md2xlv6zbh7bu2ajjx\",\"badge_font_size\":\"\",\"border_radius\":\"\",\"badge_padding\":\"\"},{\"title\":\"Sale\",\"badge_condition\":\"custom\",\"badge_for\":\"on_sale\",\"badges_type\":\"text\",\"badge_preset\":\"preset2\",\"badges_text\":\"Sale\",\"apply_for\":\"product\",\"applicable_products\":[{\"value\":3109,\"label\":\"Slim fit structured suit shirt ( ID 3109)\"},{\"value\":3117,\"label\":\"Ninexis Full Size V-Neck ( ID 3117)\"},{\"value\":3101,\"label\":\"Buttoned texture T-shirt ( ID 3101)\"},{\"value\":8233,\"label\":\"Full Wide-striped Sweater (ID#8233)\"}],\"badge_text_color\":\"#ffffff\",\"badge_bg_color\":\"#54a652\",\"badge_font_width\":\"400\",\"uniqueid\":\"rtsb_repeater_item_md2xlv6zsqazgf35vcj\",\"badge_font_size\":\"\",\"border_radius\":\"\",\"badge_padding\":\"\"},{\"title\":\"Discount\",\"badge_condition\":\"dynamic\",\"badge_for\":\"on_sale\",\"badges_type\":\"text\",\"badge_preset\":\"preset2\",\"badges_text\":\"New\",\"show_badges_percent_text\":\"on\",\"apply_for\":\"product\",\"applicable_products\":[{\"value\":658,\"label\":\"Textured cotton T-shirt ( ID 658)\"},{\"value\":3097,\"label\":\"Quilted fur-effect bag ( ID 3097)\"},{\"value\":3108,\"label\":\"Striped cotton linen shirt ( ID 3108)\"},{\"value\":3116,\"label\":\"Cream Leather Sneakers ( ID 3116)\"},{\"value\":3119,\"label\":\"Recycled Double Strap Cami ( ID 3119)\"},{\"value\":98,\"label\":\"Gathered knitted t-shirt ( ID 98)\"},{\"value\":3099,\"label\":\"Pom pom cable-knit beanie ( ID 3099)\"}],\"badge_text_color\":\"#ffffff\",\"badge_bg_color\":\"#ff0004\",\"badge_font_width\":\"400\",\"uniqueid\":\"rtsb_repeater_item_md2xlv6zri2iabepjyo\",\"badge_font_size\":\"\",\"border_radius\":\"\",\"badge_padding\":\"\"}]"
         },
         "customize_my_account": {
             "active": "on",
             "endpoint_field_intro": "",
-            "endpoint_field": "[{\"menu_visibility\":\"on\",\"repeater_type\":\"endpoint\",\"title\":\"Dashboard\",\"slug\":\"my-custom-endpoint\",\"icon\":\"custom\",\"visibility\":\"all\",\"roles\":[],\"content_position\":\"replace\",\"uniqueid\":\"dashboard\",\"deletable\":\"no\",\"custom_icon\":\"avatar\"},{\"menu_visibility\":\"on\",\"repeater_type\":\"endpoint\",\"title\":\"Orders\",\"slug\":\"orders\",\"icon\":\"custom\",\"custom_icon\":\"list-2\",\"visibility\":\"all\",\"roles\":[],\"content_position\":\"replace\",\"uniqueid\":\"orders\",\"deletable\":\"no\"},{\"menu_visibility\":\"on\",\"repeater_type\":\"endpoint\",\"title\":\"Downloads\",\"slug\":\"downloads\",\"icon\":\"custom\",\"visibility\":\"all\",\"roles\":[],\"content_position\":\"replace\",\"uniqueid\":\"downloads\",\"deletable\":\"no\",\"custom_icon\":\"downloads\"},{\"menu_visibility\":\"on\",\"repeater_type\":\"endpoint\",\"title\":\"Addresses\",\"slug\":\"edit-address\",\"icon\":\"custom\",\"visibility\":\"all\",\"roles\":[],\"content_position\":\"replace\",\"uniqueid\":\"edit-address\",\"deletable\":\"no\",\"custom_icon\":\"marker\"},{\"menu_visibility\":\"on\",\"repeater_type\":\"endpoint\",\"title\":\"Payment methods\",\"slug\":\"payment-methods\",\"icon\":\"custom\",\"visibility\":\"all\",\"roles\":[],\"content_position\":\"replace\",\"uniqueid\":\"payment-methods\",\"deletable\":\"no\",\"custom_icon\":\"payment\"},{\"menu_visibility\":\"on\",\"repeater_type\":\"endpoint\",\"title\":\"Account details\",\"slug\":\"edit-account\",\"icon\":\"custom\",\"visibility\":\"all\",\"roles\":[],\"content_position\":\"replace\",\"uniqueid\":\"edit-account\",\"deletable\":\"no\",\"custom_icon\":\"user-edit\"},{\"menu_visibility\":\"on\",\"repeater_type\":\"endpoint\",\"title\":\"Log out\",\"slug\":\"customer-logout\",\"icon\":\"custom\",\"visibility\":\"all\",\"roles\":[],\"content_position\":\"replace\",\"uniqueid\":\"customer-logout\",\"deletable\":\"no\",\"custom_icon\":\"power\"}]",
+            "endpoint_field": "[{\"uniqueid\":\"dashboard\",\"title\":\"Dashboard\",\"menu_visibility\":\"on\",\"deletable\":\"no\",\"icon\":\"none\",\"visibility\":\"all\",\"roles\":[],\"content_position\":\"replace\"},{\"uniqueid\":\"orders\",\"title\":\"Orders\",\"slug\":\"orders\",\"menu_visibility\":\"on\",\"deletable\":\"no\",\"icon\":\"none\",\"visibility\":\"all\",\"roles\":[],\"content_position\":\"replace\"},{\"uniqueid\":\"downloads\",\"title\":\"Downloads\",\"slug\":\"downloads\",\"menu_visibility\":\"on\",\"deletable\":\"no\",\"icon\":\"none\",\"visibility\":\"all\",\"roles\":[],\"content_position\":\"replace\"},{\"uniqueid\":\"edit-address\",\"title\":\"Addresses\",\"slug\":\"edit-address\",\"menu_visibility\":\"on\",\"deletable\":\"no\",\"icon\":\"none\",\"visibility\":\"all\",\"roles\":[],\"content_position\":\"replace\"},{\"uniqueid\":\"payment-methods\",\"title\":\"Payment methods\",\"slug\":\"payment-methods\",\"menu_visibility\":\"on\",\"deletable\":\"no\",\"icon\":\"none\",\"visibility\":\"all\",\"roles\":[],\"content_position\":\"replace\"},{\"uniqueid\":\"edit-account\",\"title\":\"Account details\",\"slug\":\"edit-account\",\"menu_visibility\":\"on\",\"deletable\":\"no\",\"icon\":\"none\",\"visibility\":\"all\",\"roles\":[],\"content_position\":\"replace\"},{\"uniqueid\":\"customer-logout\",\"title\":\"Log out\",\"slug\":\"customer-logout\",\"menu_visibility\":\"on\",\"deletable\":\"no\",\"icon\":\"none\",\"visibility\":\"all\",\"roles\":[]}]",
             "endpoint_font_intro": "",
             "my_acc_nav_font_size": "",
             "my_acc_nav_font_weight": "400",
@@ -798,18 +860,18 @@
             "pre_order_badge_text_color": "",
             "pre_order_badge_bg_color": "",
             "pre_order_counter_style_intro": "",
-            "pre_order_counter_background_color": "",
-            "pre_order_counter_text_color": "",
+            "pre_order_counter_background_color": "#ffffff",
+            "pre_order_counter_text_color": "#000000",
             "pre_order_counter_button_margin": ""
         },
         "currency_switcher": {
             "active": "on",
-            "show_sticky_currency_widget": "on",
+            "show_sticky_currency_widget": "",
             "show_currency_shortcode": "",
-            "currency_switcher_position": "right-middle",
-            "enable_currency_flag": "on",
+            "currency_switcher_position": "left-middle",
+            "enable_currency_flag": "",
             "enable_currency_text": "on",
-            "exchange_rates": "manually",
+            "exchange_rates": "automatically",
             "exchange_rate_resources": "cuex",
             "update_exchange_rates": "24",
             "location_settings": "",
@@ -818,16 +880,16 @@
             "checkout_currency": "customer-selected",
             "update_currency_on_cart_page": "on",
             "currency_field_intro": "",
-            "currency_options": "[{\"activate_currency\":\"on\",\"title\":\"AED\",\"currency_position\":\"left\",\"thousand_separator\":\",\",\"decimal_separator\":\".\",\"number_of_decimals\":2,\"uniqueid\":\"rtsb_repeater_item_mgj239la4yxckhqnwop\",\"custom_symbol\":\"\"},{\"activate_currency\":\"on\",\"title\":\"USD\",\"currency_position\":\"left\",\"thousand_separator\":\",\",\"decimal_separator\":\".\",\"number_of_decimals\":2,\"uniqueid\":\"rtsb_repeater_item_mgj239lbezw9h4qmep9\",\"custom_symbol\":\"\"},{\"activate_currency\":\"on\",\"title\":\"EUR\",\"currency_position\":\"left\",\"thousand_separator\":\",\",\"decimal_separator\":\".\",\"number_of_decimals\":2,\"uniqueid\":\"rtsb_repeater_item_mgj239lbkhzcp4uhqq\",\"custom_symbol\":\"\"}]",
+            "currency_options": "[{\"activate_currency\":\"on\",\"title\":\"CAD\",\"currency_rate\":\"1.42405\",\"currency_position\":\"left\",\"thousand_separator\":\",\",\"decimal_separator\":\".\",\"number_of_decimals\":2,\"uniqueid\":\"rtsb_repeater_item_1\",\"custom_symbol\":\"\"},{\"activate_currency\":\"on\",\"title\":\"AED\",\"currency_rate\":\"3.67250\",\"currency_position\":\"left\",\"thousand_separator\":\",\",\"decimal_separator\":\".\",\"number_of_decimals\":2,\"uniqueid\":\"rtsb_repeater_item_1\",\"custom_symbol\":\"\"},{\"activate_currency\":\"on\",\"title\":\"AUD\",\"currency_rate\":\"1.51930\",\"currency_position\":\"left\",\"thousand_separator\":\",\",\"decimal_separator\":\".\",\"number_of_decimals\":2,\"uniqueid\":\"rtsb_repeater_item_2\",\"custom_symbol\":\"\"}]",
             "switcher_preset": "preset1",
             "currency_text_color": "",
-            "currency_active_text_color": "",
+            "currency_active_text_color": "#ff6c23",
             "currency_text_font_size": "",
             "switcher_bg_color": "",
             "placeholder_section": "",
             "currency_label_bg_color": "",
             "currency_label_text_color": "",
-            "currency_icon_bg_color": "",
+            "currency_icon_bg_color": "#ff6c23",
             "currency_icon_color": "",
             "currency_label_font_size": "",
             "currency_icon_font_size": ""
@@ -874,27 +936,36 @@
             "group_padding": "",
             "group_margin": "",
             "form_style_intro": "",
-            "form_primary_color": "",
+            "form_primary_color": "#ff6c23",
             "form_background_color": "",
             "field_text_color": "",
-            "form_border_color": "",
-            "checkbox_background_color": "#9ef01a",
+            "form_border_color": "#ff6c23",
+            "checkbox_background_color": "#ff6c23",
             "checkbox_label_color": "",
-            "checkbox_border_color": "#9ef01a",
+            "checkbox_border_color": "#ff6c23",
             "radio_background_color": "",
             "radio_label_color": "",
             "radio_border_color": "",
             "text_select_background_color": "",
             "text_select_label_color": "",
-            "switch_background_color": "",
+            "switch_background_color": "#ff6c23",
             "switch_label_color": "",
             "price_box_style_intro": "",
             "price_box_text_color": "",
-            "price_box_background_color": "",
+            "price_box_background_color": "#ffffff00",
             "price_box_border_color": "",
             "price_box_radius": "",
             "price_box_padding": "",
-            "price_box_margin": ""
+            "price_box_margin": "",
+            "allowed_image_extensions": [
+                "jpg",
+                "png",
+                "webp"
+            ],
+            "image_button_color": "",
+            "image_button_bg_color": "",
+            "image_button_hover_color": "",
+            "image_button_hover_bg_color": ""
         },
         "checkout_fields_editor": {
             "active": "",
@@ -923,12 +994,12 @@
             "notification_position": "bottom_left",
             "notification_animate_for_top_left": "fadein",
             "notification_animate_for_top_right": "fadein",
-            "notification_animate_for_bottom_left": "left",
+            "notification_animate_for_bottom_left": "fadein",
             "notification_animate_for_bottom_right": "fadein",
             "notification_delay": "5000",
             "notification_keep_onscreen": "7000",
-            "notification_show_close_button": "on",
-            "notification_display_user_name": "on",
+            "notification_show_close_button": "",
+            "notification_display_user_name": "",
             "notification_show_on_mobile": "",
             "notification_show_processing_order": "on",
             "notification_enable_product_link": "on",
@@ -938,12 +1009,12 @@
             "notification_include_pages": [],
             "notification_exclude_pages": [],
             "notification_background_color": "",
-            "notification_link_color": "#111111",
-            "notification_link_hover_color": "#4b4b4b",
-            "notification_text_color": "#111111",
+            "notification_link_color": "#ff6c23",
+            "notification_link_hover_color": "",
+            "notification_text_color": "",
             "notification_name_address_color": "",
             "notification_purchased_time_color": "",
-            "notification_cross_button_color": "#111111"
+            "notification_cross_button_color": ""
         },
         "flash_sale_countdown": {
             "active": "on",
@@ -967,13 +1038,13 @@
             "counter_text_color": "",
             "counter_button_margin": "",
             "campaign_field_intro": "",
-            "campaign_field": "[{\"enable_campaign\":\"on\",\"title\":\"Black Friday \",\"custom_date\":\"on\",\"start_date\":\"2025-03-11 14:00\",\"end_date\":\"2027-06-11 09:40\",\"apply_for\":\"product\",\"applicable_products\":[{\"value\":4563,\"label\":\"Multi Functional Waist Slimming Presser Sports Fitness Equipment ( ID 4563)\"},{\"value\":4760,\"label\":\"Ultra Helmet Protection ( ID 4760)\"},{\"value\":3139,\"label\":\"Down Winter Jacket ( ID 3139)\"}],\"discount_type\":\"fixed\",\"discount_amount\":7,\"uniqueid\":\"rtsb_repeater_item_md720h4uftwyfd0t4y9\"}]"
+            "campaign_field": "[{\"enable_campaign\":\"on\",\"title\":\"Black Friday \",\"custom_date\":\"on\",\"start_date\":\"2025-07-08 15:53\",\"end_date\":\"2027-03-31 14:24\",\"apply_for\":\"product\",\"applicable_products\":[{\"value\":3101,\"label\":\"Buttoned texture T-shirt ( ID 3101)\"},{\"value\":3992,\"label\":\"CAU Athleta Westlake Cardigan Sweater, Dragonfruit Pink ( ID 3992)\"},{\"value\":3119,\"label\":\"Recycled Double Strap Cami ( ID 3119)\"},{\"value\":3118,\"label\":\"Wool slim houndstooth jacket ( ID 3118)\"},{\"value\":5997,\"label\":\"Travel Laptop Backpack ( ID 5997)\"}],\"discount_type\":\"percent\",\"discount_amount\":10,\"uniqueid\":\"rtsb_repeater_item_md2xdzk68hvj90ij1hb\"}]"
         },
         "quick_checkout": {
             "active": "on",
-            "quick_checkout_clear_cart": "",
+            "quick_checkout_clear_cart": "on",
             "quick_checkout_button_action": "redirect",
-            "quick_checkout_button_text": "Buy It Now",
+            "quick_checkout_button_text": "Quick Shop",
             "quick_checkout_shop_wrapper_heading": "",
             "show_quick_checkout_on_loop": "on",
             "loop_quick_checkout_position": "custom",
@@ -988,14 +1059,14 @@
             "product_hook_priority": "",
             "loop_quick_checkout_button_height": "",
             "loop_quick_checkout_button_padding": "",
-            "loop_quick_checkout_button_margin": "",
             "product_quick_checkout_button_height": "",
             "product_quick_checkout_button_padding": "",
-            "product_quick_checkout_button_margin": "",
             "quick_checkout_background_color": "",
             "quick_checkout_text_color": "",
             "quick_checkout_background_hover_color": "",
-            "quick_checkout_text_hover_color": ""
+            "quick_checkout_text_hover_color": "",
+            "loop_quick_checkout_button_margin": "",
+            "product_quick_checkout_button_margin": ""
         },
         "multi_step_checkout": {
             "active": "",
@@ -1009,6 +1080,30 @@
             "skip_login_btn_text": "",
             "place_order_btn_text": "",
             "primary_color": "",
+            "checkout_template_notice": "",
+            "checkout_layout": "layout1",
+            "order_step_visibility": "on",
+            "multi_step_icon_note": "",
+            "login_icon_settings": "",
+            "login_icon": "none",
+            "login_custom_icon": "",
+            "login_image_icon": "",
+            "billing_icon_settings": "",
+            "billing_icon": "none",
+            "billing_custom_icon": "",
+            "billing_image_icon": "",
+            "shipping_icon_settings": "",
+            "shipping_icon": "none",
+            "shipping_custom_icon": "",
+            "shipping_image_icon": "",
+            "order_icon_settings": "",
+            "order_icon": "none",
+            "order_custom_icon": "",
+            "order_image_icon": "",
+            "payment_icon_settings": "",
+            "payment_icon": "none",
+            "payment_custom_icon": "",
+            "payment_image_icon": "",
             "wrapper_padding": "",
             "timeline_styles": "",
             "timeline_color": "",
@@ -1055,7 +1150,7 @@
         "back_order": {
             "active": "on",
             "back_order_max_allowed_order": "5",
-            "back_order_avail_date": "2025-08-14",
+            "back_order_avail_date": "2025-04-30",
             "back_order_avail_msg": "On Backorder: Expected availability by {availability_date}.",
             "back_order_text_style_intro": "",
             "back_order_text_color": "",
@@ -1073,9 +1168,9 @@
             "active": "on",
             "sticky_settings": "",
             "sticky_position": "bottom",
-            "visibility_triggers": "1000",
+            "visibility_triggers": "822",
             "show_fullwidth": "",
-            "sticky_bar_width": "1290",
+            "sticky_bar_width": "1320",
             "sticky_bar_animation": "slide",
             "button_label": "Add to Cart",
             "visibility_settings": "",
@@ -1083,10 +1178,10 @@
             "show_product_title": "on",
             "show_quantity_selector": "on",
             "show_on_variation": "on",
-            "responsive_visibility": "default",
+            "responsive_visibility": "desktop",
             "bar_style_intro": "",
             "sticky_color_scheme": "light",
-            "sticky_bar_primary_color": "",
+            "sticky_bar_primary_color": "#ff6c23",
             "sticky_bar_bg_color": "",
             "sticky_bar_title_tag": "h4",
             "sticky_bar_title_font_size": "",
@@ -1103,10 +1198,65 @@
             "input_border_color": "",
             "qty_color": "",
             "sticky_bar_button": "",
-            "sticky_bar_button_text_color": "#111111",
+            "sticky_bar_button_text_color": "",
             "sticky_bar_button_hover_text_color": "",
-            "sticky_bar_button_bg_color": "#9ef01a",
+            "sticky_bar_button_bg_color": "",
             "sticky_bar_button_hover_bg_color": ""
+        },
+        "bulk_discounts": {
+            "general_settings": "",
+            "discount_message_in_product_loop": "",
+            "discount_message_in_product_details": "on",
+            "enable_cart_message": "",
+            "cart_message": "Bulk Discount Applied!!",
+            "disable_coupons": "",
+            "rules_field_intro": "",
+            "rules": "[{\"title\":\"Bulk Discount\",\"apply_for\":\"product\",\"discount_type\":\"percentage\",\"discount_apply_on\":\"regular-price\",\"bulk_discount_condition\":\"5:5|10:7|15:10\",\"user_roles\":[],\"uniqueid\":\"rtsb_repeater_item_md5tndvxvavsa6iqw5\",\"applicable_products\":[{\"value\":8233,\"label\":\"Full Wide-striped Sweater (ID#8233)\"}]}]",
+            "badge_text_color": "",
+            "badge_bg_color": "",
+            "notice_bg_color": "",
+            "notice_border_color": "",
+            "notice_text_color": "",
+            "notice_list_arrow_color": "",
+            "notice_number_color": "#ff6c23",
+            "notice_tooltip_arrow_color": "",
+            "style_settings_product_showcase": "",
+            "showcase_note_font_size": "15",
+            "showcase_note_font_color": "",
+            "showcase_note_margin": "",
+            "style_settings_product_details": "",
+            "details_page_note_font_size": "22",
+            "details_page_note_font_color": "#000000",
+            "details_page_note_margin": "",
+            "active": "on",
+            "show_discounted_price": ""
+        },
+        "bogo_bxgy_free_gift_discounts": {
+            "general_settings": "",
+            "discount_note_in_product_loop": "",
+            "discount_note_in_product_details": "on",
+            "bxgybogo_cart_message": "Discount Applied On {{bxgy_products}}",
+            "bxgybogo_disable_coupons": "",
+            "bxgybogo_rules_field_intro": "",
+            "bxgybogo_rules": "[{\"title\":\"Buy X Get Y\",\"discount_type\":\"bogo\",\"applicable_product\":[{\"value\":5997,\"label\":\"Travel Laptop Backpack (ID#5997)\"}],\"required_quantity\":1,\"discount_product_quantity\":1,\"discount_calculation\":\"full\",\"user_roles\":[],\"uniqueid\":\"rtsb_repeater_item_md5tvr15sch1ogsgrmc\",\"discount_product\":[{\"value\":5997,\"label\":\"Travel Laptop Backpack (ID#5997)\"}]}]",
+            "style_settings_tooltips": "",
+            "badge_text_color": "",
+            "badge_bg_color": "",
+            "notice_bg_color": "",
+            "notice_border_color": "",
+            "notice_text_color": "",
+            "notice_tooltip_arrow_color": "",
+            "tooltip_product_name_color": "",
+            "tooltip_product_name_hover_color": "",
+            "style_settings_product_showcase": "",
+            "showcase_note_font_size": "15",
+            "showcase_note_font_color": "",
+            "showcase_note_margin": "",
+            "style_settings_product_details": "",
+            "details_page_note_font_size": "22",
+            "details_page_note_font_color": "#010101",
+            "details_page_note_margin": "",
+            "active": "on"
         },
         "shopify_checkout": {
             "active": "",
@@ -1196,6 +1346,16 @@
             "header_cart_icon_color": "",
             "header_cart_icon_hover_color": "",
             "header_cart_icon_font_size": "15",
+            "cart_button_styles_settings": "",
+            "cart_button_height": "",
+            "cart_button_width": "",
+            "cart_button_padding": "",
+            "cart_button_border_style": "",
+            "cart_button_border_width": "",
+            "cart_button_border_color": "",
+            "cart_button_border_radius": "",
+            "cart_button_bg_color": "",
+            "cart_button_hover_bg_color": "",
             "footer_menu_styles_settings": "",
             "footer_menu_color": "",
             "footer_menu_hover_color": "",
@@ -1207,61 +1367,44 @@
             "step_menu_hover_color": "",
             "step_menu_font_size": "15"
         },
-        "bulk_discounts": {
-            "general_settings": "",
-            "discount_message_in_product_loop": "",
-            "discount_message_in_product_details": "on",
-            "enable_cart_message": "",
-            "cart_message": "Bulk Discount Applied!!",
-            "disable_coupons": "",
-            "rules_field_intro": "",
-            "rules": "[{\"title\":\"Discount Title\",\"apply_for\":\"product\",\"applicable_products\":[{\"value\":3139,\"label\":\"Down Winter Jacket ( ID 3139)\"}],\"discount_type\":\"percentage\",\"discount_apply_on\":\"regular-price\",\"bulk_discount_condition\":\"5:5|10:7|15:10\",\"user_roles\":[],\"uniqueid\":\"rtsb_repeater_item_md72kbbol60p29dy6p\"}]",
-            "badge_text_color": "",
-            "badge_bg_color": "",
-            "notice_bg_color": "",
-            "notice_border_color": "",
-            "notice_text_color": "",
-            "notice_list_arrow_color": "",
-            "notice_number_color": "",
-            "notice_tooltip_arrow_color": "",
-            "style_settings_product_showcase": "",
-            "showcase_note_font_size": "15",
-            "showcase_note_font_color": "",
-            "showcase_note_margin": "",
-            "style_settings_product_details": "",
-            "details_page_note_font_size": "22",
-            "details_page_note_font_color": "",
-            "details_page_note_margin": "",
-            "active": "on"
-        },
-        "bogo_bxgy_free_gift_discounts": {
-            "general_settings": "",
-            "discount_note_in_product_loop": "",
-            "discount_note_in_product_details": "on",
-            "bxgybogo_cart_message": "Discount Applied On {{bxgy_products}}",
-            "bxgybogo_disable_coupons": "",
-            "bxgybogo_rules_field_intro": "",
-            "bxgybogo_rules": "[{\"title\":\"Bogo\",\"discount_type\":\"bogo\",\"applicable_product\":[{\"value\":4760,\"label\":\"Ultra Helmet Protection (ID#4760)\"}],\"required_quantity\":1,\"discount_product_quantity\":1,\"discount_calculation\":\"full\",\"user_roles\":[],\"uniqueid\":\"rtsb_repeater_item_md72ksctdrb089qd4mh\",\"discount_product\":[{\"value\":3123,\"label\":\"Ultra Protection Helmet (ID#3123)\"}]}]",
-            "style_settings_tooltips": "",
-            "badge_text_color": "",
-            "badge_bg_color": "",
-            "notice_bg_color": "",
-            "notice_border_color": "",
-            "notice_text_color": "",
-            "notice_tooltip_arrow_color": "",
-            "tooltip_product_name_color": "",
-            "tooltip_product_name_hover_color": "",
-            "style_settings_product_showcase": "",
-            "showcase_note_font_size": "15",
-            "showcase_note_font_color": "",
-            "showcase_note_margin": "",
-            "style_settings_product_details": "",
-            "details_page_note_font_size": "22",
-            "details_page_note_font_color": "#dc0000",
-            "details_page_note_margin": "",
-            "active": "on"
+        "smart_coupons": {
+            "active": "",
+            "coupon_settings": "",
+            "coupon_admin_columns": [
+                "coupon_groups",
+                "start_date",
+                "total_sales",
+                "used_in_orders",
+                "url_coupon"
+            ],
+            "enable_bulk_generator": "on",
+            "enable_coupon_exporter": "on",
+            "coupon_shortcode_info": "",
+            "coupon_shortcode_attr": "",
+            "sc_section_card": "",
+            "sc_coupon_bg_color": "",
+            "sc_coupon_text_color": "",
+            "sc_coupon_radius": "",
+            "sc_coupon_padding": "",
+            "sc_coupon_gap": "",
+            "sc_section_pill": "",
+            "sc_pill_bg_color": "",
+            "sc_pill_text_color": "",
+            "sc_section_side": "",
+            "sc_side_bg_color": "",
+            "sc_side_text_color": "",
+            "sc_section_divider": "",
+            "sc_dot_color": "",
+            "sc_section_expired": "",
+            "sc_expired_bg_color": "",
+            "sc_section_validity": "",
+            "sc_validity_text_color": "",
+            "sc_section_typography": "",
+            "sc_discount_font_size": "",
+            "sc_code_font_size": ""
         },
         "partial_pay": {
+            "active": "",
             "partial_pay_settings_intro": "",
             "partial_pay_in_product_loop": "",
             "default_payment_type": "full",
@@ -1296,9 +1439,9 @@
             "pp_note_padding": "",
             "pp_note_margin": "",
             "pp_text_style_intro": "",
-            "pp_form_primary_color": "#9ef01b",
+            "pp_form_primary_color": "",
             "pp_form_background_color": "",
-            "pp_radio_label_color": "#000000",
+            "pp_radio_label_color": "",
             "pp_radio_price_color": "",
             "pp_field_text_color": "",
             "pp_form_border_color": "",
@@ -1306,8 +1449,358 @@
             "pp_margin": "",
             "pp_badge_style_intro": "",
             "pp_badge_text_color": "",
-            "pp_badge_bg_color": "",
-            "active": "on"
+            "pp_badge_bg_color": ""
+        },
+        "gift_card": {
+            "active": "",
+            "general_settings": "",
+            "publish_card": [
+                "processing",
+                "completed"
+            ],
+            "product_page_pricing_title": "Choose Gift Amount",
+            "card_number_pattern": "ABCD-EFG-***-**-******",
+            "card_validity_message": "This gift card is valid for {{validity}} days from the date of purchase.",
+            "pricing_button_form_style": "",
+            "pricing_button_title_font_size": "20",
+            "pricing_button_title_text_color": "",
+            "pricing_button_title_font_weight": "400",
+            "pricing_button_title_margin": "",
+            "pricing_button": "",
+            "pricing_button_bg_color": "",
+            "pricing_button_text_color": "",
+            "pricing_button_border_color": "",
+            "pricing_button_hover_bg_color": "",
+            "pricing_button_hover_text_color": "",
+            "pricing_button_hover_border_color": "",
+            "pricing_button_height": "40",
+            "pricing_button_font_size": "15",
+            "validity_text": "",
+            "validity_text_color": "",
+            "validity_text_font_size": "15",
+            "validity_text_margin": "",
+            "table_style_settings": "",
+            "table_heading_font_size": "15",
+            "table_heading_padding": "",
+            "table_cell_padding": "",
+            "table_cell_border_color": "",
+            "style_settings_button": "",
+            "button_bg_color": "",
+            "button_text_color": "",
+            "button_border_color": "",
+            "button_hover_bg_color": "",
+            "button_hover_text_color": "",
+            "button_hover_border_color": "",
+            "button_height": "40",
+            "button_width": "100",
+            "button_font_size": "15",
+            "next_prev_button": "",
+            "nxt_prv_button_bg_color": "",
+            "nxt_prv_button_text_color": "",
+            "nxt_prv_button_border_color": "",
+            "nxt_prv_button_hover_bg_color": "",
+            "nxt_prv_button_hover_text_color": "",
+            "nxt_prv_button_hover_border_color": "",
+            "nxt_prv_button_height": "40",
+            "nxt_prv_button_width": "150",
+            "nxt_prv_button_font_size": "15",
+            "redeem_form_style": "",
+            "form_button_title_font_size": "20",
+            "form_button_title_margin": "",
+            "form_field_height": "45",
+            "form_button_width": "150",
+            "form_button_width_font_size": "15",
+            "form_button_bg_color": "",
+            "form_button_text_color": "",
+            "form_button_border_color": "",
+            "form_button_hover_bg_color": "",
+            "form_button_hover_text_color": "",
+            "form_button_hover_border_color": ""
+        },
+        "pdf_invoice": {
+            "active": "",
+            "header_settings": "",
+            "pdf_logo": "",
+            "logo_width": "100",
+            "company_name": "",
+            "office_address": "",
+            "invoice_settings": "",
+            "template_layout": "layout1",
+            "paper_size": "a4",
+            "generate_invoice_number": "on",
+            "invoice_start_number": "1",
+            "invoice_prefix": "",
+            "invoice_suffix": "",
+            "display_shipping": "on",
+            "customer_note": "on",
+            "pdf_button_show": [
+                "wc-pending",
+                "wc-processing",
+                "wc-on-hold",
+                "wc-completed",
+                "wc-cancelled",
+                "wc-refunded",
+                "wc-failed",
+                "wc-checkout-draft",
+                "wc-rtsb-backordered",
+                "wc-rtsb-preordered",
+                "wc-rtsb-partial-pay"
+            ],
+            "pdf_view": "download",
+            "footer_settings": "",
+            "footer_text": "",
+            "add_page_number": "on",
+            "body_font_size": "14",
+            "heading_bg": "#111111"
+        },
+        "extended_cross_sell": {
+            "active": "",
+            "popup_title": "You may also like",
+            "product_source": "cross_sell",
+            "applicable_products": [],
+            "applicable_categories": [],
+            "popup_delay": "500",
+            "template_layout": "layout1",
+            "products_limit": "4",
+            "btn_bg": "",
+            "btn_color": "",
+            "btn_border_color": "",
+            "btn_border_hover_color": "",
+            "btn_bg_hover": "",
+            "btn_hover_color": ""
+        },
+        "abandoned_cart_recovery": {
+            "active": "",
+            "abandoned_time": "20",
+            "disable_tracking_roles": [
+                "editor",
+                "author"
+            ],
+            "notify_recovery_to_admin": "",
+            "recovery_notify_title": "Cart Recovered",
+            "recovery_admin_email": "",
+            "unsubscribe_page": "",
+            "email_settings": "",
+            "from_name": "",
+            "from_address": "",
+            "reply_to_address": "",
+            "coupon_settings": "",
+            "delete_coupons_automatically": "",
+            "email_template": ""
+        },
+        "popup_builder": {
+            "active": "",
+            "display_popup": "all_pages",
+            "applicable_pages": [],
+            "applicable_products": [],
+            "applicable_categories": [],
+            "applicable_tags": [],
+            "trigger_type": "time",
+            "popup_delay": "500",
+            "scroll_percentage": "30",
+            "frequency": "once",
+            "entry_animation": "fade_in",
+            "exit_animation": "fade_out",
+            "hide_on_mobile": "on",
+            "modal_width": "",
+            "modal_wrapper_padding": "",
+            "modal_wrapper_margin": "",
+            "modal_bg_color": "",
+            "modal_box_shadow_color": "",
+            "modal_overly_color": "",
+            "modal_border_radius": ""
+        },
+        "save_for_buy_later": {
+            "active": "",
+            "save_for_later_text": "Save For Later",
+            "remove_button_text": "Remove from list",
+            "save_for_later_page": "",
+            "show_buy_later_on_product_page": "",
+            "products_limit": "10",
+            "table_columns_visibility": [
+                "thumbnail",
+                "current_price",
+                "stock",
+                "quantity",
+                "date",
+                "actions"
+            ],
+            "btn_bg": "",
+            "btn_color": "",
+            "btn_border_color": "",
+            "btn_border_hover_color": "",
+            "btn_bg_hover": "",
+            "btn_hover_color": "",
+            "btn_border_radius": "",
+            "btn_padding": ""
+        },
+        "catalog_mode": {
+            "active": "",
+            "enable_for": "all_users",
+            "add_to_cart_action": "hide",
+            "apply_to_pages": "all_pages",
+            "apply_to_products": "all_products",
+            "applicable_products": [],
+            "include_categories": [],
+            "exclude_categories": [],
+            "contact_buttons": [
+                "email",
+                "call"
+            ],
+            "custom_button_settings_intro": "",
+            "product_page_button_text": "Contact Us",
+            "product_page_button_link": "",
+            "whatsapp_settings_intro": "",
+            "whatsapp_button_text": "Whatsapp Us",
+            "whatsapp_number": "",
+            "whatsapp_message": "",
+            "call_button_settings_intro": "",
+            "call_button_text": "Call Now",
+            "call_button_number": "",
+            "email_button_settings_intro": "",
+            "email_button_text": "Email Us",
+            "email_button_address": "your-site@gmail.com",
+            "inquiry_settings_intro": "",
+            "inquiry_button_text": "Request Quote",
+            "inquiry_page": "",
+            "inquiry_query_args": [
+                "name",
+                "sku",
+                "id",
+                "url"
+            ],
+            "shop_page_button_text": "More Info",
+            "price_action": "show",
+            "price_replacement_text": "Call for Price",
+            "price_style_intro": "",
+            "product_page_price_font_size": "",
+            "product_page_price_bg": "",
+            "product_page_price_color": "",
+            "product_page_price_border_width": "",
+            "product_page_price_border_color": "",
+            "product_page_price_border_radius": "",
+            "product_page_price_padding": "",
+            "email_btn_style_intro": "",
+            "email_btn_bg": "",
+            "email_btn_color": "",
+            "email_btn_border_color": "",
+            "email_btn_bg_hover": "",
+            "email_btn_hover_color": "",
+            "email_btn_border_hover_color": "",
+            "email_btn_border_radius": "",
+            "email_btn_padding": "",
+            "whatsapp_btn_style_intro": "",
+            "whatsapp_btn_bg": "",
+            "whatsapp_btn_color": "",
+            "whatsapp_btn_border_color": "",
+            "whatsapp_btn_bg_hover": "",
+            "whatsapp_btn_hover_color": "",
+            "whatsapp_btn_border_hover_color": "",
+            "whatsapp_btn_border_radius": "",
+            "whatsapp_btn_padding": "",
+            "call_btn_style_intro": "",
+            "call_btn_bg": "",
+            "call_btn_color": "",
+            "call_btn_border_color": "",
+            "call_btn_bg_hover": "",
+            "call_btn_hover_color": "",
+            "call_btn_border_hover_color": "",
+            "call_btn_border_radius": "",
+            "call_btn_padding": "",
+            "inquiry_btn_style_intro": "",
+            "inquiry_btn_bg": "",
+            "inquiry_btn_color": "",
+            "inquiry_btn_border_color": "",
+            "inquiry_btn_bg_hover": "",
+            "inquiry_btn_hover_color": "",
+            "inquiry_btn_border_hover_color": "",
+            "inquiry_btn_border_radius": "",
+            "inquiry_btn_padding": "",
+            "custom_btn_style_intro": "",
+            "custom_btn_bg": "",
+            "custom_btn_color": "",
+            "custom_btn_border_color": "",
+            "custom_btn_bg_hover": "",
+            "custom_btn_hover_color": "",
+            "custom_btn_border_hover_color": "",
+            "custom_btn_border_radius": "",
+            "custom_btn_padding": ""
+        },
+        "back_in_stock_notifier": {
+            "active": "",
+            "out_of_stock_message": "Currently Unavailable",
+            "out_of_stock_details_message": "Dont worry! Enter your email and we will notify you when its available again.",
+            "already_in_waitlist_message": "Dont worry! You are already on the waiting list for this product.",
+            "email_input_placeholder": "Enter your email",
+            "show_email_label": "on",
+            "email_input_label": "Email",
+            "button_text": "Notify Me",
+            "success_message": "You will be notified when this product is back in stock.",
+            "enable_privacy_checkbox": "on",
+            "privacy_checkbox_text": "I have read and accept the <a href=\"{{privacy_policy_url}}\">Privacy Policy</a>. ",
+            "enable_recaptcha": "",
+            "recaptcha_version": "v2_checkbox",
+            "recaptcha_site_key": "",
+            "recaptcha_theme": "light",
+            "subscription_email_settings_intro": "",
+            "subscription_email_enabled": "on",
+            "subscription_email_subject": "You are on the waitlist for {{product_name}}",
+            "subscription_email_body": "\t\t<h2>Hi {{customer_name}},</h2>\n\t\t<p>Thank you for joining the waitlist for <strong>{{product_name}}</strong>.</p>\n\t\t<p>We'll notify you as soon as it’s back in stock!</p>\n\t\t<p>\n\t\t\t<strong>Product:</strong> {{product_name}}<br>\n\t\t\t<strong>View product:</strong>\n\t\t\t<a href=\"{{product_url}}\" target=\"_blank\" rel=\"noopener noreferrer\">\n\t\t\t\t{{product_url}}\n\t\t\t</a>\n\t\t</p>\n\t\t<p>\n\t\t\tBest regards,<br>\n\t\t\t{{site_name}}\n\t\t</p>\n\t\t",
+            "admin_email_settings_intro": "",
+            "admin_email_enabled": "on",
+            "email_admin_recipient": "your-site@gmail.com",
+            "admin_email_subject": "New waitlist subscription for {{product_name}}",
+            "admin_email_body": "\t\t<p><strong>A new customer has subscribed to the waitlist.</strong></p>\n\t\t<p>\n\t\t\t<strong>Customer:</strong> {{customer_name}} ({{customer_email}})<br>\n\t\t\t<strong>Product:</strong> {{product_name}}<br>\n\t\t\t<strong>Date:</strong> {{date_subscribed}}\n\t\t</p>\n\n\t\t<p>\n\t\t\t<strong>View product:</strong>\n\t\t\t<a href=\"{{product_url}}\" target=\"_blank\" rel=\"noopener noreferrer\">\n\t\t\t\t{{product_url}}\n\t\t\t</a>\n\t\t</p>\n\n\t\t",
+            "back_in_stock_email_settings_intro": "",
+            "back_in_stock_email_enabled": "on",
+            "back_in_stock_email_subject": "Back in stock for {{product_name}}",
+            "back_in_stock_email_body": "\t\t<h2>Hi {{customer_name}}!</h2>\n\t\t<p>\n\t\t\tGreat news! <strong>{{product_name}}</strong> is back in stock.\n\t\t</p>\n\t\t<p>\n\t\t\t<strong>Shop now:</strong>\n\t\t\t<a href=\"{{product_url}}\" target=\"_blank\" rel=\"noopener noreferrer\">\n\t\t\t\t{{product_url}}\n\t\t\t</a>\n\t\t</p>\n\t\t",
+            "wrapper_styles_intro": "",
+            "wrapper_min_height": "",
+            "wrapper_bg": "",
+            "wrapper_border_color": "",
+            "wrapper_border_width": "",
+            "wrapper_border_radius": "",
+            "wrapper_padding": "",
+            "wrapper_margin": "",
+            "button_styles_intro": "",
+            "custom_btn_font_size": "",
+            "custom_btn_bg": "",
+            "custom_btn_color": "",
+            "custom_btn_border_color": "",
+            "custom_btn_bg_hover": "",
+            "custom_btn_hover_color": "",
+            "custom_btn_border_hover_color": "",
+            "custom_btn_border_width": "",
+            "custom_btn_border_radius": "",
+            "custom_btn_padding": ""
+        },
+        "mega_menu": {
+            "active": "",
+            "general_notice": "",
+            "animation_type": "fade",
+            "animation_speed": "300",
+            "item_reveal_delay": "50",
+            "default_menu_width": "content",
+            "default_custom_width": "800",
+            "default_position": "align",
+            "layout_preset": "classic",
+            "responsive_notice": "",
+            "tablet_breakpoint": "1024",
+            "mobile_breakpoint": "767",
+            "desktop_trigger": "hover",
+            "tablet_trigger": "click",
+            "mobile_mode": "drawer",
+            "mobile_disable_animations": "on",
+            "mobile_lazy_load": "on",
+            "mobile_disable": "",
+            "styles_notice": "",
+            "panel_bg_color": "",
+            "panel_border_radius": "",
+            "panel_shadow": "",
+            "panel_padding": "",
+            "badge_default_bg": "#e53935",
+            "badge_default_color": "#ffffff"
         }
     }
 }
