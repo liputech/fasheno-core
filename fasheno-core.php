@@ -27,7 +27,9 @@ if ( class_exists( 'RT\\FashenoCore\\Init' ) ) :
 	RT\FashenoCore\Init::instance();
 endif;
 
-define( 'RDTHEME_CORE_DEMO_CONTENT', plugin_dir_path( __FILE__ ) . 'demo-content/' );
-define( 'RDTHEME_CORE_BASE_URL', plugin_dir_url( __FILE__ ) . 'demo-content/' );
+require_once FASHENO_CORE_BASE_DIR . 'demo-importer/init.php';
 
-require_once RDTHEME_CORE_DEMO_CONTENT . 'demo-content.php';
+// define( 'RDTHEME_CORE_DEMO_CONTENT', plugin_dir_path( __FILE__ ) . 'demo-content/' );
+// define( 'RDTHEME_CORE_BASE_URL', plugin_dir_url( __FILE__ ) . 'demo-content/' );
+//
+// require_once RDTHEME_CORE_DEMO_CONTENT . 'demo-content.php';
