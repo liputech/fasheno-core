@@ -121,7 +121,10 @@ return [
         'rtsb-products-slider' => [ 'filter_categories' ],
         'rtsb-products-list' => [ 'filter_categories' ],
         'rtsb-products-grid' => [ 'filter_categories' ],
-        'rtsb-products-single-category' => [ 'select_cat' ],
+        'rtsb-products-single-category' => [
+            'select_cat',
+            'repeater_category_custom_images_fields' =>'category_item_id',
+        ],
         'rtsb-category-showcase-tabs' => [
             'include_cats',
             'repeater_category_custom_images_fields' =>'category_item_id',
